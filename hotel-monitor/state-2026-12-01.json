@@ -118,6 +118,37 @@
      "2026-12-18"
     ]
    }
+  },
+  "rzepiskaview": {
+   "name": "RzepiskaView",
+   "location": "Rzepiska (Tatry)",
+   "booking_property_id": 6023556,
+   "booking_name_exact": "RzepiskaView",
+   "accommodation_type": "Dom wakacyjny, 3*, 9,6 (20 opinii)",
+   "weekends_booking": {
+    "2026-12-04": null,
+    "2026-12-11": null,
+    "2026-12-18": 3040,
+    "2027-02-05": null
+   },
+   "delta_vs_previous_run": {
+    "2026-12-18": "baseline"
+   },
+   "formula_verified": false,
+   "hotel_record": {
+    "value": 3040,
+    "dates": [
+     "2026-12-18"
+    ],
+    "set_on_run": 52
+   },
+   "best_in_window": {
+    "value": 3040,
+    "dates": [
+     "2026-12-18"
+    ]
+   },
+   "notes": "Dom wakacyjny: cena zapewne za caly obiekt; konektor nie pokazuje sniadania, brak 'sniadanie' w facilities. Wymog sniadania prawdopodobnie NIEspelniony. Cross-check niewykonany. Nazwa 'Rzepiska View' = not_resolved, trafia tylko 'RzepiskaView' (regula anty-falszywie-negatywna)."
   }
  },
  "thresholds_triggered": {
@@ -150,7 +181,8 @@
  },
  "notes": [
   "Probka 4 z 17 weekendow. Cross-check przegladarkowy i Triverna niewykonane (przebieg nienadzorowany).",
-  "Promocje spozywcze: brak potwierdzonych cen i dat w wynikach wyszukiwania."
+  "Promocje spozywcze: brak potwierdzonych cen i dat w wynikach wyszukiwania.",
+  "Dodano hotel F: RzepiskaView (id 6023556), baseline 18-20.12 = 3040. 4.12, 11.12, 5.02.2027 brak dostepnosci; 25.12 tez brak."
  ],
  "watch_next_run": [
   "cross-check Pieniny 18.12",
