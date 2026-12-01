@@ -2,7 +2,7 @@
  "run_date": "2026-12-01",
  "run_seq": 52,
  "run_type": "sample",
- "headline": "Caryńska 4-6.12 = 1209,60 (blisko rekordu 1155). Poziom 511 brak dostepnosci 4.12 i 11.12. Muczne 760.",
+ "headline": "Strony wlasne: Carynska 4-6.12 = 1155 (Standard ze sniadaniem, okazja <=1200). Pieniny 18.12 = 1469 (promo do 2.12). Kasprowy 5.02 = 2730. Booking drozej wszedzie.",
  "window": {
   "from_friday": "2026-12-04",
   "to_sunday": "2027-03-28",
@@ -17,7 +17,7 @@
   "nights": 2
  },
  "currency": "PLN",
- "source": "konektor Booking.com accommodations_search_headless (probka 4 weekendow); bez cross-checku przegladarkowego",
+ "source": "konektor Booking.com + strony wlasne (Profitroom, Hoteladmin) przez przegladarke, 1.12.2026",
  "supersedes": null,
  "previous_run": "state-2026-11-24.json",
  "hotels": {
@@ -35,14 +35,57 @@
    },
    "hotel_record": {
     "value": 1155,
-    "channel": "wlasna, niezweryfikowany"
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-04"
+    ],
+    "set_on_run": 52,
+    "note": "zrownany z dotychczasowym 1155, teraz zweryfikowany"
    },
    "best_in_window": {
-    "value": 1209.6,
+    "value": 1155,
+    "channel": "strona wlasna",
     "dates": [
      "2026-12-04"
     ]
-   }
+   },
+   "own_site": "booking.profitroom.com/pl/carynskaresortspa (r1_child5-12=1)",
+   "weekends_own_site": {
+    "2026-12-04": 1155,
+    "2026-12-11": 1345,
+    "2027-02-05": 1250
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-04": {
+     "booking": 1209.6,
+     "own_site": 1155,
+     "delta_booking_minus_own": 54.6,
+     "delta_pct": 4.7,
+     "room_name": "Standard 22 m2, 3 os.",
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    },
+    "2026-12-11": {
+     "booking": 1509.6,
+     "own_site": 1345,
+     "delta_booking_minus_own": 164.6,
+     "delta_pct": 12.2,
+     "room_name": null,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    },
+    "2027-02-05": {
+     "booking": 1409.6,
+     "own_site": 1250,
+     "delta_booking_minus_own": 159.6,
+     "delta_pct": 12.8,
+     "room_name": null,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    }
+   },
+   "formula_verified": true,
+   "formula_verification": "1.12.2026: Standard 22 m2 dla 3 os. ze sniadaniem, oferta bezzwrotna 1155 zl (elastyczna 1200; z rabatem newsletterowym -10%: 1039,50)."
   },
   "bachledka": {
    "booking_property_id": 312697,
@@ -61,6 +104,38 @@
     "dates": [
      "2026-12-04"
     ]
+   },
+   "own_site": "klub.strachanresort.sk (Hoteladmin)",
+   "eur_pln_nbp": {
+    "rate": 4.4732,
+    "date": "2026-11-30"
+   },
+   "weekends_own_site": {
+    "2026-12-04": null,
+    "2026-12-11": 3435.42
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-04": {
+     "booking": 3244.46,
+     "own_site": null,
+     "delta_booking_minus_own": null,
+     "delta_pct": null,
+     "room_name": null,
+     "breakfast": null,
+     "verdict": "tylko Booking (strona wlasna: Nedostupne)"
+    },
+    "2026-12-11": {
+     "booking": 3779.44,
+     "own_site": 3435.42,
+     "delta_booking_minus_own": 344.02,
+     "delta_pct": 10.0,
+     "room_name": "Izba Komfort",
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "own_site_eur": 768,
+     "own_site_club_eur": 736,
+     "own_site_club_pln": 3292.28
+    }
    }
   },
   "poziom511": {
@@ -74,9 +149,36 @@
    },
    "hotel_record": {
     "value": 2344,
+    "channel": "strona wlasna",
     "dates": [
      "2027-02-05"
-    ]
+    ],
+    "note": "zrownany 1.12.2026"
+   },
+   "own_site": "booking.profitroom.com/pl/poziom511jurawellnesshotelspa (r1_child5-15=1)",
+   "weekends_own_site": {
+    "2026-12-11": null,
+    "2027-02-05": 2344
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-11": {
+     "booking": null,
+     "own_site": null,
+     "delta_booking_minus_own": null,
+     "delta_pct": null,
+     "room_name": null,
+     "breakfast": null,
+     "verdict": "brak w obu kanalach"
+    },
+    "2027-02-05": {
+     "booking": null,
+     "own_site": 2344,
+     "delta_booking_minus_own": null,
+     "delta_pct": null,
+     "room_name": null,
+     "breakfast": "tak",
+     "verdict": "tylko strona wlasna (Booking nie mierzony)"
+    }
    }
   },
   "muczne": {
@@ -90,7 +192,21 @@
    "hotel_record": {
     "value": 760
    },
-   "formula_verified": true
+   "formula_verified": true,
+   "weekends_own_site": {
+    "2026-12-04": 760
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-04": {
+     "booking": 760,
+     "own_site": 760,
+     "delta_booking_minus_own": 0,
+     "delta_pct": 0.0,
+     "room_name": "CPL",
+     "breakfast": "tak",
+     "verdict": "parytet (taryfa)"
+    }
+   }
   },
   "pieniny_grand": {
    "booking_property_id": 9662061,
@@ -113,10 +229,47 @@
     "set_on_run": 51
    },
    "best_in_window": {
-    "value": 1577,
+    "value": 1469.44,
+    "channel": "strona wlasna (promo do 2.12)",
     "dates": [
      "2026-12-18"
     ]
+   },
+   "own_site": "booking.profitroom.com/pl/pieninygrandszczawnica (r1_child4-12=1)",
+   "weekends_own_site": {
+    "2026-12-04": 1755.62,
+    "2026-12-11": 1789.24,
+    "2026-12-18": 1469.44
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-04": {
+     "booking": 1871,
+     "own_site": 1755.62,
+     "delta_booking_minus_own": 115.38,
+     "delta_pct": 6.6,
+     "room_name": null,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    },
+    "2026-12-11": {
+     "booking": 1906,
+     "own_site": 1789.24,
+     "delta_booking_minus_own": 116.76,
+     "delta_pct": 6.5,
+     "room_name": null,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    },
+    "2026-12-18": {
+     "booking": 1577,
+     "own_site": 1469.44,
+     "delta_booking_minus_own": 107.56,
+     "delta_pct": 7.3,
+     "room_name": null,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "SuperBox Black Friday bezzwrotna, wazna do 2.12.2026 23:59; standard bezzwrotna 1792 (klub 1612,80), elastyczna 1875"
+    }
    }
   },
   "rzepiskaview": {
@@ -148,7 +301,8 @@
      "2026-12-18"
     ]
    },
-   "notes": "Dom wakacyjny: cena zapewne za caly obiekt; konektor nie pokazuje sniadania, brak 'sniadanie' w facilities. Wymog sniadania prawdopodobnie NIEspelniony. Cross-check niewykonany. Nazwa 'Rzepiska View' = not_resolved, trafia tylko 'RzepiskaView' (regula anty-falszywie-negatywna)."
+   "notes": "Dom wakacyjny: cena zapewne za caly obiekt; konektor nie pokazuje sniadania, brak 'sniadanie' w facilities. Wymog sniadania prawdopodobnie NIEspelniony. Cross-check niewykonany. Nazwa 'Rzepiska View' = not_resolved, trafia tylko 'RzepiskaView' (regula anty-falszywie-negatywna). Strona wlasna: nie znaleziono (tylko OTA: hotele.pl, alohacamp).",
+   "own_site": null
   },
   "bachleda_kasprowy": {
    "name": "Bachleda Hotel Kasprowy",
@@ -167,39 +321,64 @@
    },
    "formula_verified": false,
    "hotel_record": {
-    "value": 3032,
+    "value": 2730,
+    "channel": "strona wlasna",
     "dates": [
      "2027-02-05"
     ],
     "set_on_run": 52
    },
    "best_in_window": {
-    "value": 3032,
+    "value": 2730,
+    "channel": "strona wlasna",
     "dates": [
      "2027-02-05"
     ]
    },
-   "notes": "Sniadanie i pokoj nieznane (konektor), cross-check niewykonany. Brak dostepnosci 4.12, 11.12, 18.12."
+   "notes": "Sniadanie i pokoj nieznane (konektor), cross-check niewykonany. Brak dostepnosci 4.12, 11.12, 18.12.",
+   "own_site": "kasprowy.pl -> booking.profitroom.com/pl/bachledahotelkasprowy (r1_child4-12=1)",
+   "weekends_own_site": {
+    "2026-12-04": null,
+    "2026-12-11": null,
+    "2026-12-18": null,
+    "2027-02-05": 2730
+   },
+   "cross_check_vs_own_site": {
+    "2027-02-05": {
+     "booking": 3032,
+     "own_site": 2730,
+     "delta_booking_minus_own": 302,
+     "delta_pct": 11.1,
+     "room_name": null,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "Pakiet Pelen Relaksu 2730; bezzwrotna ze sniadaniem 3020 (2718 z rabatem newsletterowym)"
+    }
+   }
   }
  },
  "thresholds_triggered": {
   "global": {
-   "okazja_<=1200": false,
+   "okazja_<=1200": "Carynska 4-6.12 strona wlasna 1155 (Standard, sniadanie)",
    "nowy_rekord_absolutny": false
   },
   "per_hotel": {
    "carynska": {
-    "blisko_rekordu": "1209,60 vs 1155 (+4,7%)"
+    "okazja_<=1200": "1155 strona wlasna",
+    "rozjazd_vs_wlasna": "11.12 +12,2%, 5.02 +12,8%"
    },
    "poziom511": {
-    "zmiana_dostepnosci": "brak 4.12 i 11.12"
+    "blisko_rekordu": "5.02 strona wlasna 2344 = rekord"
    },
    "bachledka": {
-    "wzrost": "+10,6% 5.02.2027",
-    "zmiana_dostepnosci": "pojawily sie 4.12 i 11.12"
+    "rozjazd_vs_wlasna": "11.12 Booking +10,0% vs 768 EUR",
+    "zmiana_dostepnosci": "4.12 tylko Booking"
    },
    "pieniny_grand": {
     "blisko_rekordu": "1577 vs 1507 (+4,6%)"
+   },
+   "bachleda_kasprowy": {
+    "rozjazd_vs_wlasna": "5.02 Booking +11,1%"
    }
   }
  },
@@ -214,7 +393,8 @@
   "Probka 4 z 17 weekendow. Cross-check przegladarkowy i Triverna niewykonane (przebieg nienadzorowany).",
   "Promocje spozywcze: brak potwierdzonych cen i dat w wynikach wyszukiwania.",
   "Dodano hotel F: RzepiskaView (id 6023556), baseline 18-20.12 = 3040. 4.12, 11.12, 5.02.2027 brak dostepnosci; 25.12 tez brak.",
-  "Dodano hotel G: Bachleda Hotel Kasprowy (id 88736), baseline 5-7.02.2027 = 3032; 4.12, 11.12, 18.12 brak."
+  "Dodano hotel G: Bachleda Hotel Kasprowy (id 88736), baseline 5-7.02.2027 = 3032; 4.12, 11.12, 18.12 brak.",
+  "Cross-check stron wlasnych wykonany 1.12 (sesja nadzorowana). RzepiskaView: brak strony wlasnej. Muczne: taryfa."
  ],
  "watch_next_run": [
   "cross-check Pieniny 18.12",
