@@ -149,6 +149,37 @@
     ]
    },
    "notes": "Dom wakacyjny: cena zapewne za caly obiekt; konektor nie pokazuje sniadania, brak 'sniadanie' w facilities. Wymog sniadania prawdopodobnie NIEspelniony. Cross-check niewykonany. Nazwa 'Rzepiska View' = not_resolved, trafia tylko 'RzepiskaView' (regula anty-falszywie-negatywna)."
+  },
+  "bachleda_kasprowy": {
+   "name": "Bachleda Hotel Kasprowy",
+   "location": "Zakopane (Kościelisko)",
+   "booking_property_id": 88736,
+   "booking_name_exact": "Bachleda Hotel Kasprowy",
+   "accommodation_type": "Hotel 4*, 8,7 (2135 opinii)",
+   "weekends_booking": {
+    "2026-12-04": null,
+    "2026-12-11": null,
+    "2026-12-18": null,
+    "2027-02-05": 3032
+   },
+   "delta_vs_previous_run": {
+    "2027-02-05": "baseline"
+   },
+   "formula_verified": false,
+   "hotel_record": {
+    "value": 3032,
+    "dates": [
+     "2027-02-05"
+    ],
+    "set_on_run": 52
+   },
+   "best_in_window": {
+    "value": 3032,
+    "dates": [
+     "2027-02-05"
+    ]
+   },
+   "notes": "Sniadanie i pokoj nieznane (konektor), cross-check niewykonany. Brak dostepnosci 4.12, 11.12, 18.12."
   }
  },
  "thresholds_triggered": {
@@ -182,7 +213,8 @@
  "notes": [
   "Probka 4 z 17 weekendow. Cross-check przegladarkowy i Triverna niewykonane (przebieg nienadzorowany).",
   "Promocje spozywcze: brak potwierdzonych cen i dat w wynikach wyszukiwania.",
-  "Dodano hotel F: RzepiskaView (id 6023556), baseline 18-20.12 = 3040. 4.12, 11.12, 5.02.2027 brak dostepnosci; 25.12 tez brak."
+  "Dodano hotel F: RzepiskaView (id 6023556), baseline 18-20.12 = 3040. 4.12, 11.12, 5.02.2027 brak dostepnosci; 25.12 tez brak.",
+  "Dodano hotel G: Bachleda Hotel Kasprowy (id 88736), baseline 5-7.02.2027 = 3032; 4.12, 11.12, 18.12 brak."
  ],
  "watch_next_run": [
   "cross-check Pieniny 18.12",
