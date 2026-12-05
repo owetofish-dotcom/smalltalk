@@ -355,6 +355,56 @@
      "note": "Pakiet Pelen Relaksu 2730; bezzwrotna ze sniadaniem 3020 (2718 z rabatem newsletterowym)"
     }
    }
+  },
+  "orlik": {
+   "name": "Pensjonat Orlik Mountain Resort & SPA",
+   "location": "Bukowina Tatrzańska, ul. Tatrzańska 24a",
+   "measured_on": "2026-12-05",
+   "booking_property_id": 362602,
+   "booking_name_exact": "Orlik Mountain Resort & SPA",
+   "own_site": "pensjonatorlik.pl -> booking.profitroom.com/pl/pensjonatorlikmountainresort (r1_child4-10=1)",
+   "reseller": "online-reservations.com/?hotelid=362602 (reklama Google; hotelid = id Bookingu, white-label Bookingu)",
+   "weekends_booking": {
+    "2026-12-11": null,
+    "2026-12-18": 1637,
+    "2027-02-05": null
+   },
+   "weekends_own_site": {
+    "2026-12-11": null,
+    "2026-12-18": 1600,
+    "2027-02-05": null
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-18": {
+     "booking": 1637,
+     "own_site": 1600,
+     "delta_booking_minus_own": 37,
+     "delta_pct": 2.3,
+     "room_name": "Apartament DELUXE z 1 sypialnia (3 os.)",
+     "breakfast": "tak",
+     "verdict": "parytet (Booking +2,3%)",
+     "note": "oferta czesciowo zwrotna, 30% przedplaty"
+    },
+    "2027-02-05": {
+     "note": "strona wlasna: minimum 4 noce w feriach (5-9.02); Booking brak"
+    }
+   },
+   "formula_verified": true,
+   "hotel_record": {
+    "value": 1600,
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-18"
+    ],
+    "set_on_run": "52b (5.12)"
+   },
+   "best_in_window": {
+    "value": 1600,
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-18"
+    ]
+   }
   }
  },
  "thresholds_triggered": {
@@ -394,7 +444,8 @@
   "Promocje spozywcze: brak potwierdzonych cen i dat w wynikach wyszukiwania.",
   "Dodano hotel F: RzepiskaView (id 6023556), baseline 18-20.12 = 3040. 4.12, 11.12, 5.02.2027 brak dostepnosci; 25.12 tez brak.",
   "Dodano hotel G: Bachleda Hotel Kasprowy (id 88736), baseline 5-7.02.2027 = 3032; 4.12, 11.12, 18.12 brak.",
-  "Cross-check stron wlasnych wykonany 1.12 (sesja nadzorowana). RzepiskaView: brak strony wlasnej. Muczne: taryfa."
+  "Cross-check stron wlasnych wykonany 1.12 (sesja nadzorowana). RzepiskaView: brak strony wlasnej. Muczne: taryfa.",
+  "5.12: dodano hotel H Pensjonat Orlik (Bukowina). Link z reklamy Google prowadzi do online-reservations.com, ktory uzywa id Bookingu 362602."
  ],
  "watch_next_run": [
   "cross-check Pieniny 18.12",
