@@ -437,7 +437,9 @@
      "room_name": "Podwojny pokoj VIP z lozkiem queen-size i sofa (3 os.) / Booking: Pokoj trzyosobowy Executive",
      "breakfast": "tak",
      "verdict": "parytet (cena publiczna)",
-     "free_cancellation_until": "2026-12-10"
+     "free_cancellation_until": "2026-12-10",
+     "own_site_effective": 2616.9,
+     "verdict_effective": "Booking drozej o 10,5% vs cena ALL"
     },
     "2026-12-18": {
      "verdict": "brak pokoju dla 3 os. w obu kanalach"
@@ -450,29 +452,35 @@
      "room_name": "Podwojny pokoj VIP z sofa (3 os.)",
      "breakfast": "tak",
      "verdict": "Booking drozej (+4,1%)",
-     "free_cancellation_until": "2027-02-04"
+     "free_cancellation_until": "2027-02-04",
+     "own_site_effective": 2753.93,
+     "verdict_effective": "Booking drozej o 9,3% vs cena ALL"
     }
    },
    "booking_rate_note": "room_search: pokoj trzyosobowy Executive, wariant blokow _2_33 = cena dla 2+1 (zgodna z accor); _3_33 to wyzszy wariant, nie brac",
    "formula_verified": true,
    "hotel_record": {
     "value": 2616.9,
-    "channel": "accor, cena klubowa ALL",
+    "channel": "accor, cena ALL",
     "dates": [
      "2026-12-11"
     ],
-    "set_on_run": "52b (5.12)",
-    "public": 2890.96
+    "set_on_run": "52b (5.12)"
    },
    "best_in_window": {
-    "value": 2890.96,
-    "channel": "accor, cena publiczna (11.12 i 5.02)",
+    "value": 2616.9,
+    "channel": "accor, cena ALL",
     "dates": [
-     "2026-12-11",
-     "2027-02-05"
+     "2026-12-11"
     ]
    },
-   "notes": "Pobyt 10-13.12 sledzi osobne zadanie 'Paryz hotel 10-13.12'."
+   "notes": "Pobyt 10-13.12 sledzi osobne zadanie 'Paryz hotel 10-13.12'.",
+   "all_member": "Dominik ma konto ALL: cena efektywna accor = cena dla Klubowiczow (gdy pokazana), inaczej publiczna -5%",
+   "weekends_own_site_effective": {
+    "2026-12-11": 2616.9,
+    "2026-12-18": null,
+    "2027-02-05": 2753.93
+   }
   }
  },
  "thresholds_triggered": {
