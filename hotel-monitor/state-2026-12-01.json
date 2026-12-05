@@ -405,6 +405,74 @@
      "2026-12-18"
     ]
    }
+  },
+  "novotel_gdl": {
+   "name": "Novotel Paris Gare de Lyon",
+   "location": "Paryż, 2 rue Hector Malot",
+   "measured_on": "2026-12-05",
+   "tariff": "TYLKO taryfa elastyczna (bezplatne anulowanie) ze sniadaniem",
+   "booking_property_id": 54142,
+   "booking_name_exact": "Novotel Paris Gare de Lyon",
+   "own_site": "all.accor.com/booking/pl/accor/hotel/1735?dateIn=..&dateOut=..&compositions=2-5 (cena publiczna; cena klubowa ALL osobno)",
+   "eur_pln_nbp": {
+    "rate": 4.449,
+    "date": "2026-12-04"
+   },
+   "weekends_booking": {
+    "2026-12-11": 2891.77,
+    "2026-12-18": null,
+    "2027-02-05": 3009.26
+   },
+   "weekends_own_site": {
+    "2026-12-11": 2890.96,
+    "2026-12-18": null,
+    "2027-02-05": 2890.96
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-11": {
+     "booking": 2891.77,
+     "own_site": 2890.96,
+     "own_site_eur": 649.8,
+     "own_site_club_eur": 588.2,
+     "room_name": "Podwojny pokoj VIP z lozkiem queen-size i sofa (3 os.) / Booking: Pokoj trzyosobowy Executive",
+     "breakfast": "tak",
+     "verdict": "parytet (cena publiczna)",
+     "free_cancellation_until": "2026-12-10"
+    },
+    "2026-12-18": {
+     "verdict": "brak pokoju dla 3 os. w obu kanalach"
+    },
+    "2027-02-05": {
+     "booking": 3009.26,
+     "own_site": 2890.96,
+     "own_site_eur": 649.8,
+     "own_site_club_eur": 619.0,
+     "room_name": "Podwojny pokoj VIP z sofa (3 os.)",
+     "breakfast": "tak",
+     "verdict": "Booking drozej (+4,1%)",
+     "free_cancellation_until": "2027-02-04"
+    }
+   },
+   "booking_rate_note": "room_search: pokoj trzyosobowy Executive, wariant blokow _2_33 = cena dla 2+1 (zgodna z accor); _3_33 to wyzszy wariant, nie brac",
+   "formula_verified": true,
+   "hotel_record": {
+    "value": 2616.9,
+    "channel": "accor, cena klubowa ALL",
+    "dates": [
+     "2026-12-11"
+    ],
+    "set_on_run": "52b (5.12)",
+    "public": 2890.96
+   },
+   "best_in_window": {
+    "value": 2890.96,
+    "channel": "accor, cena publiczna (11.12 i 5.02)",
+    "dates": [
+     "2026-12-11",
+     "2027-02-05"
+    ]
+   },
+   "notes": "Pobyt 10-13.12 sledzi osobne zadanie 'Paryz hotel 10-13.12'."
   }
  },
  "thresholds_triggered": {
@@ -445,7 +513,8 @@
   "Dodano hotel F: RzepiskaView (id 6023556), baseline 18-20.12 = 3040. 4.12, 11.12, 5.02.2027 brak dostepnosci; 25.12 tez brak.",
   "Dodano hotel G: Bachleda Hotel Kasprowy (id 88736), baseline 5-7.02.2027 = 3032; 4.12, 11.12, 18.12 brak.",
   "Cross-check stron wlasnych wykonany 1.12 (sesja nadzorowana). RzepiskaView: brak strony wlasnej. Muczne: taryfa.",
-  "5.12: dodano hotel H Pensjonat Orlik (Bukowina). Link z reklamy Google prowadzi do online-reservations.com, ktory uzywa id Bookingu 362602."
+  "5.12: dodano hotel H Pensjonat Orlik (Bukowina). Link z reklamy Google prowadzi do online-reservations.com, ktory uzywa id Bookingu 362602.",
+  "5.12: dodano hotel I Novotel Paris Gare de Lyon (tylko elastyczna + sniadanie)."
  ],
  "watch_next_run": [
   "cross-check Pieniny 18.12",
