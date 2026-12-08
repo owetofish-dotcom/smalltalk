@@ -1,0 +1,488 @@
+{
+ "run_date": "2026-12-08",
+ "run_seq": 53,
+ "run_type": "sample",
+ "headline": "Poziom 511 5.02 strona wlasna 2326 = nowy rekord hotelu. Carynska 18.12 = 1155 (okazja). Novotel 11.12: brak pokoju 3-os. Pieniny 18.12 +18% (promo wygasla).",
+ "window": {
+  "from_friday": "2026-12-11",
+  "to_sunday": "2027-04-04",
+  "horizon_days": 120
+ },
+ "party": {
+  "adults": 2,
+  "children_ages": [
+   5
+  ],
+  "rooms": 1,
+  "nights": 2
+ },
+ "currency": "PLN",
+ "source": "konektor Booking.com + strony wlasne (Profitroom, Accor) przez przegladarke, 8.12.2026",
+ "supersedes": null,
+ "previous_run": "state-2026-12-01.json",
+ "hotels": {
+  "carynska": {
+   "booking_property_id": 1822553,
+   "weekends_booking": {
+    "2026-12-11": 1509.6,
+    "2026-12-18": 1309.6,
+    "2027-02-05": 1409.6
+   },
+   "delta_vs_previous_run": {
+    "2026-12-11": "0",
+    "2026-12-18": "nowy pomiar",
+    "2027-02-05": "0"
+   },
+   "hotel_record": {
+    "value": 1155,
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-04",
+     "2026-12-18"
+    ],
+    "set_on_run": 52
+   },
+   "best_in_window": {
+    "value": 1155,
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-18"
+    ]
+   },
+   "own_site": "booking.profitroom.com/pl/carynskaresortspa (r1_child5-12=1)",
+   "weekends_own_site": {
+    "2026-12-11": 1345,
+    "2026-12-18": 1155,
+    "2027-02-05": 1250
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-11": {
+     "booking": 1509.6,
+     "own_site": 1345,
+     "delta_pct": 12.2,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    },
+    "2026-12-18": {
+     "booking": 1309.6,
+     "own_site": 1155,
+     "delta_pct": 13.4,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "bezzwrotna; elastyczna 1200; newsletter -10% = 1039,50"
+    },
+    "2027-02-05": {
+     "booking": 1409.6,
+     "own_site": 1250,
+     "delta_pct": 12.8,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    }
+   },
+   "formula_verified": true,
+   "formula_verification": "1.12.2026: Standard 22 m2 dla 3 os. ze sniadaniem, oferta bezzwrotna 1155 zl (elastyczna 1200; z rabatem newsletterowym -10%: 1039,50)."
+  },
+  "bachledka": {
+   "booking_property_id": 312697,
+   "weekends_booking": {
+    "2026-12-11": null,
+    "2026-12-18": null,
+    "2027-02-05": 4283.89
+   },
+   "delta_vs_previous_run": {
+    "2026-12-11": "zniknal z Bookingu (poprz. 3779,44)",
+    "2027-02-05": "-37 (-0,9%)"
+   },
+   "best_in_window": {
+    "value": 4283.89,
+    "channel": "Booking",
+    "dates": [
+     "2027-02-05"
+    ]
+   },
+   "own_site": "klub.strachanresort.sk (Hoteladmin)",
+   "eur_pln_nbp": {
+    "rate": 4.4732,
+    "date": "2026-11-30"
+   },
+   "weekends_own_site": {},
+   "cross_check_vs_own_site": {
+    "note": "strona wlasna niesprawdzona 8.12 (silnik wymaga kalendarza)"
+   }
+  },
+  "poziom511": {
+   "booking_property_id": 331218,
+   "weekends_booking": {
+    "2026-12-11": 3033.5,
+    "2026-12-18": null,
+    "2027-02-05": 2647
+   },
+   "delta_vs_previous_run": {
+    "2026-12-11": "termin ponownie dostepny",
+    "2027-02-05": "-18 (-0,8%) strona wlasna"
+   },
+   "hotel_record": {
+    "value": 2326,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-02-05"
+    ],
+    "set_on_run": 53
+   },
+   "own_site": "booking.profitroom.com/pl/poziom511jurawellnesshotelspa (r1_child5-15=1)",
+   "weekends_own_site": {
+    "2026-12-11": 2690,
+    "2026-12-18": null,
+    "2027-02-05": 2326
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-11": {
+     "booking": 3033.5,
+     "own_site": 2690,
+     "delta_pct": 12.8,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    },
+    "2027-02-05": {
+     "booking": 2647,
+     "own_site": 2326,
+     "delta_pct": 13.8,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "bezzwrotna; czesciowo zwrotna 2540"
+    },
+    "2026-12-18": {
+     "verdict": "tylko brak Booking; strona wlasna niesprawdzona"
+    }
+   },
+   "best_in_window": {
+    "value": 2326,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-02-05"
+    ]
+   }
+  },
+  "muczne": {
+   "booking_property_id": 3048540,
+   "weekends_booking": {},
+   "delta_vs_previous_run": {
+    "2026-12-11": "0",
+    "2026-12-18": "0"
+   },
+   "hotel_record": {
+    "value": 760
+   },
+   "formula_verified": true,
+   "weekends_own_site": {
+    "2026-12-11": 760,
+    "2026-12-18": 760,
+    "2027-02-05": null
+   },
+   "cross_check_vs_own_site": {
+    "note": "cennik: 160 zl/os. do 22.12.2026; od 23.12 200 zl/os.; +30 zl weekend; dostawka 120 zl/os.; dzieci do lat 5 bez oplaty bez osobnego lozka; po 02.01.2027 brak cennika"
+   }
+  },
+  "pieniny_grand": {
+   "booking_property_id": 9662061,
+   "weekends_booking": {
+    "2026-12-11": 1832,
+    "2026-12-18": 1908.5,
+    "2027-02-05": 2087
+   },
+   "delta_vs_previous_run": {
+    "2026-12-11": "Booking -74 (-3,9%); wlasna -131,24 (-7,3%)",
+    "2026-12-18": "Booking +331,5 (+21%); wlasna +262,56 (+17,9%) promo wygasla",
+    "2027-02-05": "nowy pomiar"
+   },
+   "hotel_record": {
+    "booking": 1507,
+    "own_site": 1458,
+    "dates": [
+     "2026-12-18"
+    ],
+    "set_on_run": 51
+   },
+   "best_in_window": {
+    "value": 1658,
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-11"
+    ]
+   },
+   "own_site": "booking.profitroom.com/pl/pieninygrandszczawnica (r1_child4-12=1)",
+   "weekends_own_site": {
+    "2026-12-11": 1658,
+    "2026-12-18": 1732,
+    "2027-02-05": 1906
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-11": {
+     "booking": 1832,
+     "own_site": 1658,
+     "delta_pct": 10.5,
+     "club": 1374.4,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    },
+    "2026-12-18": {
+     "booking": 1908.5,
+     "own_site": 1732,
+     "delta_pct": 10.2,
+     "club": 1433.6,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    },
+    "2027-02-05": {
+     "booking": 2087,
+     "own_site": 1906,
+     "delta_pct": 9.5,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    }
+   }
+  },
+  "rzepiskaview": {
+   "name": "RzepiskaView",
+   "location": "Rzepiska (Tatry)",
+   "booking_property_id": 6023556,
+   "booking_name_exact": "RzepiskaView",
+   "accommodation_type": "Dom wakacyjny, 3*, 9,6 (20 opinii)",
+   "weekends_booking": {
+    "2026-12-11": null,
+    "2026-12-18": 3040,
+    "2027-02-05": null
+   },
+   "delta_vs_previous_run": {
+    "2026-12-18": "0"
+   },
+   "formula_verified": false,
+   "hotel_record": {
+    "value": 3040,
+    "dates": [
+     "2026-12-18"
+    ],
+    "set_on_run": 52
+   },
+   "best_in_window": {
+    "value": 3040,
+    "dates": [
+     "2026-12-18"
+    ]
+   },
+   "notes": "Dom wakacyjny: cena zapewne za caly obiekt; konektor nie pokazuje sniadania, brak 'sniadanie' w facilities. Wymog sniadania prawdopodobnie NIEspelniony. Cross-check niewykonany. Nazwa 'Rzepiska View' = not_resolved, trafia tylko 'RzepiskaView' (regula anty-falszywie-negatywna). Strona wlasna: nie znaleziono (tylko OTA: hotele.pl, alohacamp).",
+   "own_site": null,
+   "weekends_own_site": {}
+  },
+  "bachleda_kasprowy": {
+   "name": "Bachleda Hotel Kasprowy",
+   "location": "Zakopane (Kościelisko)",
+   "booking_property_id": 88736,
+   "booking_name_exact": "Bachleda Hotel Kasprowy",
+   "accommodation_type": "Hotel 4*, 8,7 (2135 opinii)",
+   "weekends_booking": {
+    "2026-12-11": null,
+    "2026-12-18": null,
+    "2027-02-05": 3032
+   },
+   "delta_vs_previous_run": {
+    "2027-02-05": "0"
+   },
+   "formula_verified": false,
+   "hotel_record": {
+    "value": 2730,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-02-05"
+    ],
+    "set_on_run": 52
+   },
+   "best_in_window": {
+    "value": 2730,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-02-05"
+    ]
+   },
+   "notes": "Sniadanie i pokoj nieznane (konektor), cross-check niewykonany. Brak dostepnosci 4.12, 11.12, 18.12.",
+   "own_site": "kasprowy.pl -> booking.profitroom.com/pl/bachledahotelkasprowy (r1_child4-12=1)",
+   "weekends_own_site": {
+    "2026-12-18": null,
+    "2027-02-05": 2730
+   },
+   "cross_check_vs_own_site": {
+    "2027-02-05": {
+     "booking": 3032,
+     "own_site": 2730,
+     "delta_pct": 11.1,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    }
+   }
+  },
+  "orlik": {
+   "name": "Pensjonat Orlik Mountain Resort & SPA",
+   "location": "Bukowina Tatrzańska, ul. Tatrzańska 24a",
+   "measured_on": "2026-12-08",
+   "booking_property_id": 362602,
+   "booking_name_exact": "Orlik Mountain Resort & SPA",
+   "own_site": "pensjonatorlik.pl -> booking.profitroom.com/pl/pensjonatorlikmountainresort (r1_child4-10=1)",
+   "reseller": "online-reservations.com/?hotelid=362602 (reklama Google; hotelid = id Bookingu, white-label Bookingu)",
+   "weekends_booking": {
+    "2026-12-11": null,
+    "2026-12-18": 1637,
+    "2027-02-05": null
+   },
+   "weekends_own_site": {
+    "2026-12-11": null,
+    "2026-12-18": 1600
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-18": {
+     "booking": 1637,
+     "own_site": 1600,
+     "delta_pct": 2.3,
+     "breakfast": "tak",
+     "verdict": "parytet"
+    }
+   },
+   "formula_verified": true,
+   "hotel_record": {
+    "value": 1600,
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-18"
+    ],
+    "set_on_run": "52b (5.12)"
+   },
+   "best_in_window": {
+    "value": 1600,
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-18"
+    ]
+   },
+   "delta_vs_previous_run": {
+    "2026-12-18": "0"
+   }
+  },
+  "novotel_gdl": {
+   "name": "Novotel Paris Gare de Lyon",
+   "location": "Paryż, 2 rue Hector Malot",
+   "measured_on": "2026-12-05",
+   "tariff": "TYLKO taryfa elastyczna (bezplatne anulowanie) ze sniadaniem",
+   "booking_property_id": 54142,
+   "booking_name_exact": "Novotel Paris Gare de Lyon",
+   "own_site": "all.accor.com/booking/pl/accor/hotel/1735?dateIn=..&dateOut=..&compositions=2-5 (cena publiczna; cena klubowa ALL osobno)",
+   "eur_pln_nbp": {
+    "rate": 4.4395,
+    "date": "2026-12-07"
+   },
+   "weekends_booking": {
+    "2026-12-11": null,
+    "2026-12-18": null,
+    "2027-02-05": 2992.53
+   },
+   "weekends_own_site": {
+    "2026-12-11": null,
+    "2026-12-18": null,
+    "2027-02-05": 2884.89
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-11": {
+     "verdict": "brak pokoju 3-os.; tylko 4-os. VIP: Booking 2783,20 (_1_33) / 3052,71 (_2_33); accor ALL 624,20 EUR = 2771,2 zl, publiczna 689,80 EUR",
+     "own_site_effective_4p": 2771.2
+    },
+    "2027-02-05": {
+     "booking": 2992.53,
+     "own_site": 2884.89,
+     "own_site_eur": 649.8,
+     "own_site_club_eur": 619.0,
+     "own_site_effective": 2748.2,
+     "verdict_effective": "Booking drozej o 8,9% vs cena ALL",
+     "breakfast": "tak"
+    }
+   },
+   "booking_rate_note": "room_search: pokoj trzyosobowy Executive, wariant blokow _2_33 = cena dla 2+1 (zgodna z accor); _3_33 to wyzszy wariant, nie brac",
+   "formula_verified": true,
+   "hotel_record": {
+    "value": 2616.9,
+    "channel": "accor, cena ALL",
+    "dates": [
+     "2026-12-11"
+    ],
+    "set_on_run": "52b (5.12)"
+   },
+   "best_in_window": {
+    "value": 2748.2,
+    "channel": "accor, cena ALL",
+    "dates": [
+     "2027-02-05"
+    ]
+   },
+   "notes": "Pobyt 10-13.12 sledzi osobne zadanie 'Paryz hotel 10-13.12'.",
+   "all_member": "Dominik ma konto ALL: cena efektywna accor = cena dla Klubowiczow (gdy pokazana), inaczej publiczna -5%",
+   "weekends_own_site_effective": {
+    "2026-12-11": null,
+    "2026-12-18": null,
+    "2027-02-05": 2748.2
+   },
+   "delta_vs_previous_run": {
+    "2026-12-11": "pokoj 3-os. zniknal w obu kanalach",
+    "2027-02-05": "Booking -16,73 (-0,6%); accor ALL -5,7 zl (-0,2%)"
+   }
+  }
+ },
+ "thresholds_triggered": {
+  "global": {
+   "okazja_<=1200": "Carynska 18-20.12 strona wlasna 1155",
+   "nowy_rekord_absolutny": false
+  },
+  "per_hotel": {
+   "carynska": {
+    "okazja": "1155",
+    "rownany_rekord": "1155",
+    "rozjazd": "Booking +12-13%"
+   },
+   "poziom511": {
+    "nowy_rekord": "2326 (5.02, strona wlasna)",
+    "rozjazd": "+12,8% / +13,8%",
+    "zmiana_dostepnosci": "11.12 znowu dostepny"
+   },
+   "bachledka": {
+    "zmiana_dostepnosci": "11.12 zniknal z Bookingu"
+   },
+   "pieniny_grand": {
+    "rozjazd": "Booking +10,5% 11.12, +10,2% 18.12"
+   },
+   "bachleda_kasprowy": {
+    "rozjazd": "+11,1%"
+   },
+   "novotel_gdl": {
+    "zmiana_dostepnosci": "brak pokoju 3-os. 11.12 w obu kanalach"
+   }
+  }
+ },
+ "cheapest_overall_any_channel": {
+  "price": 760,
+  "hotel": "Muczne",
+  "dates": [
+   "2026-12-11",
+   "2026-12-18"
+  ]
+ },
+ "notes": [
+  "Probka 3 z 17 weekendow (11.12, 18.12, 5.02). Okno przesunieto: od 11.12.2026.",
+  "Bachledka: strona wlasna niesprawdzona. Poziom 511 18.12, Kasprowy 11.12, Orlik 5.02 strony wlasne niesprawdzone.",
+  "Muczne: po 02.01.2027 brak cennika. Zadanie dla Dominika: telefon +48 516 824 694 (dostawka 120 zl/os. za dobe?, dziecko do lat 5 bez oplaty, Domek Mysliwski sniadanie).",
+  "Promocje spozywcze: brak potwierdzonych cen i dat."
+ ],
+ "watch_next_run": [
+  "Novotel 3-os. pokoj 11.12",
+  "Poziom 511 rekord 2326",
+  "Carynska 1155",
+  "Bachledka strona wlasna",
+  "Muczne stawki po 23.12"
+ ],
+ "methodology": "accommodations_search_headless, 2 dorosli + dziecko 5 lat, PLN"
+}
