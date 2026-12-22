@@ -1,0 +1,523 @@
+{
+ "run_date": "2026-12-22",
+ "run_seq": 56,
+ "run_type": "sample",
+ "headline": "Orlik 12-14.03 strona wlasna 1368 zl (Pokoj CLASSIC 3 os., sniadanie) = nowy rekord hotelu (bylo 1600). Novotel 8-10.01 z ALL 2406 zl = nowy rekord hotelu (bylo 2617). Muczne swieta 25-27.12 = 920 zl.",
+ "window": {
+  "from_friday": "2026-12-25",
+  "to_sunday": "2027-04-18",
+  "horizon_days": 120
+ },
+ "party": {
+  "adults": 2,
+  "children_ages": [
+   5
+  ],
+  "rooms": 1,
+  "nights": 2
+ },
+ "currency": "PLN",
+ "source": "konektor Booking.com + strony wlasne (Profitroom, Accor, cennik Muczne) przez wbudowana przegladarke, 22.12.2026",
+ "supersedes": null,
+ "previous_run": "state-2026-12-15.json",
+ "hotels": {
+  "carynska": {
+   "booking_property_id": 1822553,
+   "own_site": "booking.profitroom.com/pl/carynskaresortspa (r1_child5-12=1)",
+   "weekends_booking": {
+    "2026-12-25": 1409.6,
+    "2027-01-08": 1409.6,
+    "2027-02-05": 1409.6
+   },
+   "weekends_own_site": {
+    "2026-12-25": 1300,
+    "2027-01-08": 1250,
+    "2027-02-05": 1250
+   },
+   "delta_vs_previous_run": {
+    "2026-12-25": "nowy termin",
+    "2027-01-08": "0",
+    "2027-02-05": "0"
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-25": {
+     "booking": 1409.6,
+     "own_site": 1300,
+     "delta_pct": 8.4,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "Cena dnia elastyczna ze sniadaniem 1300; bezzwrotna niewidoczna; Bieszczadzkie Swieta HB 3000"
+    },
+    "2027-01-08": {
+     "booking": 1409.6,
+     "own_site": 1250,
+     "delta_pct": 12.8,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "bezzwrotna 1250 (newsletter -10% = 1125); elastyczna 1300 (1170)"
+    },
+    "2027-02-05": {
+     "booking": 1409.6,
+     "own_site": 1250,
+     "delta_pct": 12.8,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "bezzwrotna 1250 (1125 z newsletterem); elastyczna 1300; ferie HB 2240"
+    }
+   },
+   "hotel_record": {
+    "value": 1155,
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-04",
+     "2026-12-18"
+    ],
+    "set_on_run": 52
+   },
+   "best_in_window": {
+    "value": 1250,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-01-08",
+     "2027-02-05"
+    ]
+   }
+  },
+  "bachledka": {
+   "booking_property_id": 312697,
+   "own_site": "klub.strachanresort.sk (Hoteladmin)",
+   "weekends_booking": {
+    "2026-12-25": null,
+    "2027-01-08": null,
+    "2027-02-05": 4285.12
+   },
+   "weekends_own_site": {},
+   "delta_vs_previous_run": {
+    "2026-12-25": "nowy termin",
+    "2027-01-08": "0",
+    "2027-02-05": "Booking -34,07 (-0,8%)"
+   },
+   "cross_check_vs_own_site": {
+    "note": "strona wlasna niesprawdzona 22.12: silnik Hoteladmin wymaga kalendarza, pominieto przy tym przebiegu"
+   },
+   "best_in_window": {
+    "value": 4285.12,
+    "channel": "Booking",
+    "dates": [
+     "2027-02-05"
+    ]
+   }
+  },
+  "poziom511": {
+   "booking_property_id": 331218,
+   "own_site": "booking.profitroom.com/pl/poziom511jurawellnesshotelspa (r1_child5-15=1)",
+   "weekends_booking": {
+    "2026-12-25": 2861,
+    "2027-01-08": 2647,
+    "2027-02-05": 2647
+   },
+   "weekends_own_site": {
+    "2026-12-25": 2540,
+    "2027-01-08": 2220,
+    "2027-02-05": 2220
+   },
+   "delta_vs_previous_run": {
+    "2026-12-25": "nowy termin",
+    "2027-01-08": "0",
+    "2027-02-05": "0"
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-25": {
+     "booking": 2861,
+     "own_site": 2540,
+     "delta_pct": 12.6,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "oferta czesciowo zwrotna 2540; swiateczne pakiety HB 4689"
+    },
+    "2027-01-08": {
+     "booking": 2647,
+     "own_site": 2220,
+     "delta_pct": 19.2,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "bezzwrotna 2220; czesciowo zwrotna 2540 (bezplatna anulacja do 29.12)"
+    },
+    "2027-02-05": {
+     "booking": 2647,
+     "own_site": 2220,
+     "delta_pct": 19.2,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "bezzwrotna 2220; czesciowo zwrotna 2540"
+    }
+   },
+   "hotel_record": {
+    "value": 2220,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-01-08",
+     "2027-02-05"
+    ],
+    "set_on_run": 54
+   },
+   "best_in_window": {
+    "value": 2220,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-01-08",
+     "2027-02-05"
+    ]
+   }
+  },
+  "muczne": {
+   "booking_property_id": 3048540,
+   "own_site": "lasybieszczadzkie.pl/oferta/cennik/",
+   "weekends_booking": {},
+   "weekends_own_site": {
+    "2026-12-25": 920,
+    "2027-01-08": null,
+    "2027-02-05": null
+   },
+   "delta_vs_previous_run": {
+    "2026-12-25": "nowy termin (swiateczna stawka 200 zl/os.; 18.12 bylo 760)",
+    "2027-01-08": "0",
+    "2027-02-05": "0"
+   },
+   "cross_check_vs_own_site": {
+    "note": "cennik potwierdzony 22.12: CPL 200 zl/os. 23.12.2026-02.01.2027, +30 zl weekend/os./doba => (200+30)*2*2 = 920; dostawka 120 zl/os. (jednostka niejasna); dzieci do lat 5 bez oplaty bez osobnego lozka; Domek Mysliwski 130 zl/os. 24.12-03.01; po 02.01.2027 brak cennika; dlugie weekendy moga miec min. dlugosc pobytu"
+   },
+   "hotel_record": {
+    "value": 760,
+    "dates": [
+     "2026-12-18"
+    ],
+    "set_on_run": "<=52"
+   },
+   "best_in_window": {
+    "value": 920,
+    "channel": "taryfa wlasna",
+    "dates": [
+     "2026-12-25"
+    ]
+   }
+  },
+  "pieniny_grand": {
+   "booking_property_id": 9662061,
+   "own_site": "booking.profitroom.com/pl/pieninygrandszczawnica (r1_child4-12=1)",
+   "weekends_booking": {
+    "2026-12-25": 2716,
+    "2027-01-08": 2212,
+    "2027-02-05": 2110
+   },
+   "weekends_own_site": {
+    "2026-12-25": null,
+    "2027-01-08": 2022,
+    "2027-02-05": 1922
+   },
+   "delta_vs_previous_run": {
+    "2026-12-25": "nowy termin",
+    "2027-01-08": "Booking +6 (+0,3%); strona 0",
+    "2027-02-05": "Booking +23 (+1,1%); strona +16 (+0,8%)"
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-25": {
+     "booking": 2716,
+     "own_site": null,
+     "breakfast": "niepotwierdzone",
+     "verdict": "outlier - inny pokoj/oferta",
+     "note": "na stronie wlasnej tylko pakiet swiateczny HB 10286 (klub 9257,40); restauracja nieczynna 24-26.12; oferta bez HB niedostepna"
+    },
+    "2027-01-08": {
+     "booking": 2212,
+     "own_site": 2022,
+     "delta_pct": 9.4,
+     "club": 1819.8,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "Zima w sercu Pienin; bezzwrotna 2082 (klub 1873,80); elastyczna 2166 (klub 1949,40)"
+    },
+    "2027-02-05": {
+     "booking": 2110,
+     "own_site": 1922,
+     "delta_pct": 9.8,
+     "club": 1729.8,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "Zima w sercu Pienin; bezzwrotna 1982 (klub 1783,80); elastyczna 2066 (klub 1859,40)"
+    }
+   },
+   "hotel_record": {
+    "booking": 1507,
+    "own_site": 1408,
+    "dates": [
+     "2026-12-18"
+    ],
+    "set_on_run": 54
+   },
+   "best_in_window": {
+    "value": 1922,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-02-05"
+    ],
+    "club": 1729.8
+   }
+  },
+  "rzepiskaview": {
+   "booking_property_id": 6023556,
+   "own_site": null,
+   "weekends_booking": {
+    "2026-12-25": null,
+    "2027-01-08": null,
+    "2027-02-05": null
+   },
+   "weekends_own_site": {},
+   "delta_vs_previous_run": {
+    "2026-12-25": "brak dostepnosci",
+    "2027-01-08": "0",
+    "2027-02-05": "0"
+   },
+   "hotel_record": {
+    "value": 3040,
+    "dates": [
+     "2026-12-18"
+    ],
+    "set_on_run": 52
+   },
+   "best_in_window": null,
+   "notes": "Brak dostepnosci w 3 mierzonych weekendach; 18.12 (3040) wypadl z okna."
+  },
+  "bachleda_kasprowy": {
+   "booking_property_id": 88736,
+   "own_site": "booking.profitroom.com/pl/bachledahotelkasprowy (r1_child4-12=1)",
+   "weekends_booking": {
+    "2026-12-25": null,
+    "2027-01-08": 3320,
+    "2027-02-05": 3050
+   },
+   "weekends_own_site": {
+    "2026-12-25": null,
+    "2027-01-08": 3110,
+    "2027-02-05": 2730
+   },
+   "delta_vs_previous_run": {
+    "2026-12-25": "brak w obu kanalach",
+    "2027-01-08": "0",
+    "2027-02-05": "0"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-08": {
+     "booking": 3320,
+     "own_site": 3110,
+     "delta_pct": 6.8,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "Pakiet pelen relaksu"
+    },
+    "2027-02-05": {
+     "booking": 3050,
+     "own_site": 2730,
+     "delta_pct": 11.7,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "note": "Pakiet pelen relaksu; bezzwrotna 3020 (2718 z rabatem); elastyczna 3310 (2979)"
+    }
+   },
+   "hotel_record": {
+    "value": 2730,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-02-05"
+    ],
+    "set_on_run": 52
+   },
+   "best_in_window": {
+    "value": 2730,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-02-05"
+    ]
+   }
+  },
+  "orlik": {
+   "booking_property_id": 362602,
+   "own_site": "booking.profitroom.com/pl/pensjonatorlikmountainresort (r1_child4-10=1)",
+   "weekends_booking": {
+    "2026-12-25": null,
+    "2027-01-08": null,
+    "2027-02-05": null,
+    "2027-03-12": 1671.2
+   },
+   "weekends_own_site": {
+    "2026-12-25": null,
+    "2027-01-08": null,
+    "2027-02-05": null,
+    "2027-03-12": 1368
+   },
+   "delta_vs_previous_run": {
+    "2027-03-12": "nowy termin; vs poprzedni rekord 1600: -14,5%"
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-25": {
+     "verdict": "brak w obu; strona wlasna: oferta Boze Narodzenie tylko pobyt 5 nocy"
+    },
+    "2027-01-08": {
+     "verdict": "brak w obu; strona wlasna: dostepnosc 6.01-28.02 tylko min. 5 nocy"
+    },
+    "2027-02-05": {
+     "verdict": "brak w obu; strona wlasna: min. 5 nocy"
+    },
+    "2027-03-12": {
+     "booking": 1671.2,
+     "own_site": 1368,
+     "delta_pct": 22.2,
+     "breakfast": "tak",
+     "verdict": "Booking drozej",
+     "room": "Pokoj CLASSIC 3 osobowy (17-23 m2)",
+     "note": "oferta Ceny topnieja na wiosne, elastyczna, bezplatna anulacja do 11.01.2027, 30% przedplaty; Apartament DELUXE 1600"
+    }
+   },
+   "hotel_record": {
+    "value": 1368,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-03-12"
+    ],
+    "set_on_run": 56,
+    "previous": 1600
+   },
+   "best_in_window": {
+    "value": 1368,
+    "channel": "strona wlasna",
+    "dates": [
+     "2027-03-12"
+    ]
+   }
+  },
+  "novotel_gdl": {
+   "booking_property_id": 54142,
+   "own_site": "all.accor.com/booking/pl/accor/hotel/1735 (compositions=2-5)",
+   "tariff": "TYLKO elastyczna + sniadanie",
+   "eur_pln_nbp": {
+    "rate": 4.429,
+    "date": "2026-12-21"
+   },
+   "weekends_booking": {
+    "2026-12-25": null,
+    "2027-01-08": 2655.18,
+    "2027-02-05": 2938.27,
+    "2027-03-12": 3097.86
+   },
+   "weekends_own_site": {
+    "2026-12-25": null,
+    "2027-01-08": 2656.5,
+    "2027-02-05": 2878.0,
+    "2027-03-12": 3099.4
+   },
+   "weekends_own_site_effective": {
+    "2026-12-25": null,
+    "2027-01-08": 2405.8,
+    "2027-02-05": 2741.6,
+    "2027-03-12": 2804.4
+   },
+   "delta_vs_previous_run": {
+    "2026-12-25": "brak pokoju 3-os. w obu kanalach",
+    "2027-01-08": "Booking -110,35 (-4,0%); accor ALL -229,1 (-8,7%)",
+    "2027-02-05": "Booking -125,77 (-4,1%); accor ALL -62,8 (-2,2%)",
+    "2027-03-12": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2026-12-25": {
+     "verdict": "brak pokoju 3-os. w obu kanalach (accor: niedostepny 25-27.12)"
+    },
+    "2027-01-08": {
+     "booking": 2655.18,
+     "own_site_public_eur": 599.8,
+     "own_site_club_eur": 543.2,
+     "own_site_effective": 2405.8,
+     "delta_pct_vs_all": 10.4,
+     "breakfast": "tak",
+     "room": "Podwojny pokoj VIP queen + sofa (3 os.)",
+     "verdict": "Booking drozej"
+    },
+    "2027-02-05": {
+     "booking": 2938.27,
+     "own_site_public_eur": 649.8,
+     "own_site_club_eur": 619.0,
+     "own_site_effective": 2741.6,
+     "delta_pct_vs_all": 7.2,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    },
+    "2027-03-12": {
+     "booking": 3097.86,
+     "own_site_public_eur": 699.8,
+     "own_site_club_eur": 633.2,
+     "own_site_effective": 2804.4,
+     "delta_pct_vs_all": 10.5,
+     "breakfast": "tak",
+     "verdict": "Booking drozej"
+    }
+   },
+   "booking_rate_note": "room_search: pokoj trzyosobowy Executive, wariant _2_33 (Flexible + Breakfast); parytet z cena publiczna accor 8.01 (2655 vs 2656) i 12.03 (3098 vs 3100)",
+   "hotel_record": {
+    "value": 2405.8,
+    "channel": "accor, cena ALL",
+    "dates": [
+     "2027-01-08"
+    ],
+    "set_on_run": 56,
+    "previous": 2616.9
+   },
+   "best_in_window": {
+    "value": 2405.8,
+    "channel": "accor, cena ALL",
+    "dates": [
+     "2027-01-08"
+    ]
+   }
+  }
+ },
+ "thresholds_triggered": {
+  "global": {
+   "okazja_le_1200": "brak w oknie od 25.12 (Carynska 1155 z 18.12 wypadla z okna; najtaniej Carynska 1250, 1125 z newsletterem)",
+   "nowy_rekord_absolutny": false
+  },
+  "per_hotel": {
+   "nowy_rekord": [
+    "Orlik 12-14.03 strona wlasna 1368 (bylo 1600, -14,5%)",
+    "Novotel 8-10.01 accor z ALL 2405,8 (bylo 2616,9, -8,1%)"
+   ],
+   "zmiana_dostepnosci": [
+    "Orlik 12-14.03 dostepny w obu kanalach (nowy termin)",
+    "Rzepiska, Kasprowy, Orlik, Novotel: brak 25-27.12",
+    "Pieniny 25-27.12 tylko pakiet swiateczny HB na stronie wlasnej"
+   ],
+   "rozjazd_gt_10pct": "utrzymany: Carynska 12,8%, Poziom 511 12,6-19,2%, Kasprowy 5.02 11,7%, Novotel 8.01 10,4% i 12.03 10,5%, Orlik 12.03 22,2% (Booking drozej)",
+   "spadek_ge_10pct": "Orlik 1600 -> 1368 (-14,5%, inny termin)"
+  }
+ },
+ "cheapest_overall_any_channel": {
+  "price": 920,
+  "hotel": "Muczne",
+  "dates": [
+   "2026-12-25"
+  ]
+ },
+ "notes": [
+  "Probka: 25.12, 8.01, 5.02 + 12.03 (Orlik, Novotel). Weekend 18.12 wypadl z okna (najblizszy piatek 25.12).",
+  "Bachledka: strona wlasna niesprawdzona (silnik wymaga kalendarza). Booking 5.02 4285,12.",
+  "Muczne: stawka swiateczna 200 zl/os.; po 02.01.2027 brak cennika. Zadanie dla Dominika: telefon +48 516 824 694 (dostawka 120 zl za dobe czy za pobyt, czy 5-latek wolny od oplaty, Domek Mysliwski sniadanie, min. dlugosc pobytu w swieta).",
+  "Novotel: kurs NBP 4,4290 (21.12). Booking wariant _2_33 pokoj 3-os. Executive.",
+  "Promocje spozywcze: doniesienia prasowe i Pepper, bez weryfikacji w gazetkach sieci."
+ ],
+ "watch_next_run": [
+  "Orlik 1368 (12.03) i inne marcowe weekendy",
+  "Novotel 2406 (8.01)",
+  "Carynska 1155 rekord",
+  "Muczne po 02.01.2027",
+  "Pieniny Zima w sercu Pienin"
+ ],
+ "methodology": "accommodations_search_headless / room_search, 2 dorosli + dziecko 5 lat, PLN; strony wlasne w przegladarce"
+}
