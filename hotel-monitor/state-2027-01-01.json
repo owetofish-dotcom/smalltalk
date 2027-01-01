@@ -1,0 +1,2374 @@
+{
+ "run_date": "2027-01-01",
+ "run_seq": 58,
+ "run_type": "manual",
+ "headline": "Nowy rekord: Muczne 720 zł na Booking (apartament ze śniadaniem, 14 weekendów); rekordy hoteli: Bachledka 1976, Kasprowy 1710, Poziom 511 2186.",
+ "window": {
+  "from": "2027-01-01",
+  "to": "2027-05-02",
+  "measured": [
+   "2027-01-01",
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-29",
+   "2027-02-05",
+   "2027-02-12",
+   "2027-02-19",
+   "2027-02-26",
+   "2027-03-05",
+   "2027-03-12",
+   "2027-03-19",
+   "2027-03-26",
+   "2027-04-02",
+   "2027-04-09",
+   "2027-04-16",
+   "2027-04-23",
+   "2027-04-30"
+  ]
+ },
+ "party": "2 dorosłych + dziecko 5 lat",
+ "currency": "PLN",
+ "source": "Booking MCP + strony własne (Claude in Chrome) + Trivago/lastminute/TravelDeals (punktowo)",
+ "nbp_eur": {
+  "rate": 4.4405,
+  "date": "2026-12-31"
+ },
+ "nbp_usd": {
+  "rate": 4.1874,
+  "date": "2026-12-31"
+ },
+ "supersedes": null,
+ "previous_run": "state-2026-12-29.json",
+ "hotels": {
+  "carynska": {
+   "booking_property_id": 1822553,
+   "own_site": "booking.profitroom.com/pl/carynskaresortspa (r1_child5-12=1)",
+   "weekends_booking": {
+    "2027-02-05": 1409.6,
+    "2027-01-01": 2109.6,
+    "2027-01-08": 1409.6,
+    "2027-03-12": 1409.6,
+    "2027-01-15": 1409.6,
+    "2027-01-22": 1709.6,
+    "2027-01-29": 1609.6,
+    "2027-02-12": 1709.6,
+    "2027-02-19": 1409.6,
+    "2027-02-26": 1409.6,
+    "2027-03-05": 1809.6,
+    "2027-03-19": 1409.6,
+    "2027-03-26": null,
+    "2027-04-02": 1409.6,
+    "2027-04-09": 1409.6,
+    "2027-04-16": 1409.6,
+    "2027-04-23": 1409.6,
+    "2027-04-30": null
+   },
+   "weekends_own_site": {
+    "2027-01-01": 2300.0,
+    "2027-01-08": 1250.0,
+    "2027-01-15": 1250.0,
+    "2027-01-22": 1535.0,
+    "2027-01-29": 1440.0,
+    "2027-02-05": 1250.0,
+    "2027-02-12": 1535.0,
+    "2027-02-19": 1250.0,
+    "2027-02-26": 1250.0,
+    "2027-03-05": 1630.0,
+    "2027-03-12": 1250.0,
+    "2027-03-19": 1250.0,
+    "2027-03-26": null,
+    "2027-04-02": 1250.0,
+    "2027-04-09": 1250.0,
+    "2027-04-16": 1250.0,
+    "2027-04-23": 1250.0,
+    "2027-04-30": null
+   },
+   "weekends_aggregators": {
+    "2027-03-12": {
+     "price": 1229,
+     "seller": "Triverna",
+     "source": "Trivago",
+     "board": "breakfast",
+     "refundable": false,
+     "status": "niezweryfikowana"
+    }
+   },
+   "delta_vs_previous_run": {
+    "2027-01-01": "+27,9%",
+    "2027-01-08": "0",
+    "2027-01-15": "nowy termin",
+    "2027-01-22": "nowy termin",
+    "2027-01-29": "nowy termin",
+    "2027-02-05": "0",
+    "2027-02-12": "nowy termin",
+    "2027-02-19": "nowy termin",
+    "2027-02-26": "nowy termin",
+    "2027-03-05": "nowy termin",
+    "2027-03-12": "0",
+    "2027-03-19": "nowy termin",
+    "2027-03-26": "nowy termin",
+    "2027-04-02": "nowy termin",
+    "2027-04-09": "nowy termin",
+    "2027-04-16": "nowy termin",
+    "2027-04-23": "nowy termin",
+    "2027-04-30": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-01": {
+     "booking": 2109.6,
+     "own_site": 2300.0,
+     "breakfast": true,
+     "verdict": "Booking taniej",
+     "room": "jak w kanale",
+     "diff_pln": -190.4,
+     "diff_pct": -8.3
+    },
+    "2027-01-08": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-01-15": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-01-22": {
+     "booking": 1709.6,
+     "own_site": 1535.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 174.6,
+     "diff_pct": 11.4
+    },
+    "2027-01-29": {
+     "booking": 1609.6,
+     "own_site": 1440.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 169.6,
+     "diff_pct": 11.8
+    },
+    "2027-02-05": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-02-12": {
+     "booking": 1709.6,
+     "own_site": 1535.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 174.6,
+     "diff_pct": 11.4
+    },
+    "2027-02-19": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-02-26": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-03-05": {
+     "booking": 1809.6,
+     "own_site": 1630.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 179.6,
+     "diff_pct": 11.0
+    },
+    "2027-03-12": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-03-19": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-03-26": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-02": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-04-09": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-04-16": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-04-23": {
+     "booking": 1409.6,
+     "own_site": 1250.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 159.6,
+     "diff_pct": 12.8
+    },
+    "2027-04-30": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    }
+   },
+   "hotel_record": {
+    "value": 1155,
+    "channel": "strona wlasna",
+    "dates": [
+     "2026-12-04",
+     "2026-12-18"
+    ],
+    "set_on_run": 52
+   },
+   "best_in_window": {
+    "value": 1250.0,
+    "channel": "strona własna",
+    "dates": [
+     "2027-01-08",
+     "2027-01-15",
+     "2027-02-05",
+     "2027-02-19",
+     "2027-02-26",
+     "2027-03-12",
+     "2027-03-19",
+     "2027-04-02",
+     "2027-04-09",
+     "2027-04-16",
+     "2027-04-23"
+    ]
+   }
+  },
+  "bachledka": {
+   "booking_property_id": 312697,
+   "own_site": "klub.strachanresort.sk (Hoteladmin)",
+   "weekends_booking": {
+    "2027-02-05": 4290.18,
+    "2027-01-01": null,
+    "2027-01-08": null,
+    "2027-03-12": 2703.52,
+    "2027-01-15": null,
+    "2027-01-22": null,
+    "2027-01-29": null,
+    "2027-02-12": null,
+    "2027-02-19": 4068.58,
+    "2027-02-26": 3953.35,
+    "2027-03-05": 3501.29,
+    "2027-03-19": 2703.52,
+    "2027-03-26": null,
+    "2027-04-02": 1994.4,
+    "2027-04-09": 2588.29,
+    "2027-04-16": 2588.29,
+    "2027-04-23": 2588.29,
+    "2027-04-30": 2933.99
+   },
+   "weekends_own_site": {
+    "2027-01-01": null,
+    "2027-01-08": null,
+    "2027-01-15": null,
+    "2027-01-22": null,
+    "2027-01-29": null,
+    "2027-02-05": 3485.79,
+    "2027-02-12": null,
+    "2027-02-19": 3183.84,
+    "2027-02-26": 3108.35,
+    "2027-03-05": 2655.42,
+    "2027-03-12": 2055.95,
+    "2027-03-19": 2055.95,
+    "2027-03-26": null,
+    "2027-04-02": 1976.02,
+    "2027-04-09": 1976.02,
+    "2027-04-16": 1976.02,
+    "2027-04-23": 1976.02,
+    "2027-04-30": 2375.67
+   },
+   "weekends_aggregators": {
+    "2027-04-02": {
+     "price": 2336,
+     "seller": "HolidayCheck",
+     "source": "Trivago",
+     "board": "breakfast",
+     "refundable": false,
+     "status": "niezweryfikowana"
+    }
+   },
+   "delta_vs_previous_run": {
+    "2027-01-01": "zniknęła dostępność",
+    "2027-01-08": "brak jak poprzednio",
+    "2027-01-15": "nowy termin",
+    "2027-01-22": "nowy termin",
+    "2027-01-29": "nowy termin",
+    "2027-02-05": "+0,3%",
+    "2027-02-12": "nowy termin",
+    "2027-02-19": "nowy termin",
+    "2027-02-26": "nowy termin",
+    "2027-03-05": "nowy termin",
+    "2027-03-12": "+0,3%",
+    "2027-03-19": "nowy termin",
+    "2027-03-26": "nowy termin",
+    "2027-04-02": "nowy termin",
+    "2027-04-09": "nowy termin",
+    "2027-04-16": "nowy termin",
+    "2027-04-23": "nowy termin",
+    "2027-04-30": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-01": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-08": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-15": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-22": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-29": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-02-05": {
+     "booking": 4290.18,
+     "own_site": 3485.79,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 804.39,
+     "diff_pct": 23.1
+    },
+    "2027-02-12": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-02-19": {
+     "booking": 4068.58,
+     "own_site": 3183.84,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 884.74,
+     "diff_pct": 27.8
+    },
+    "2027-02-26": {
+     "booking": 3953.35,
+     "own_site": 3108.35,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 845.0,
+     "diff_pct": 27.2
+    },
+    "2027-03-05": {
+     "booking": 3501.29,
+     "own_site": 2655.42,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 845.87,
+     "diff_pct": 31.9
+    },
+    "2027-03-12": {
+     "booking": 2703.52,
+     "own_site": 2055.95,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 647.57,
+     "diff_pct": 31.5
+    },
+    "2027-03-19": {
+     "booking": 2703.52,
+     "own_site": 2055.95,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 647.57,
+     "diff_pct": 31.5
+    },
+    "2027-03-26": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-02": {
+     "booking": 1994.4,
+     "own_site": 1976.02,
+     "breakfast": true,
+     "verdict": "parytet",
+     "room": "jak w kanale",
+     "diff_pln": 18.38,
+     "diff_pct": 0.9
+    },
+    "2027-04-09": {
+     "booking": 2588.29,
+     "own_site": 1976.02,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 612.27,
+     "diff_pct": 31.0
+    },
+    "2027-04-16": {
+     "booking": 2588.29,
+     "own_site": 1976.02,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 612.27,
+     "diff_pct": 31.0
+    },
+    "2027-04-23": {
+     "booking": 2588.29,
+     "own_site": 1976.02,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 612.27,
+     "diff_pct": 31.0
+    },
+    "2027-04-30": {
+     "booking": 2933.99,
+     "own_site": 2375.67,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 558.32,
+     "diff_pct": 23.5
+    }
+   },
+   "hotel_record": {
+    "value": 1976.02,
+    "channel": "strona własna",
+    "dates": [
+     "2027-04-02",
+     "2027-04-09",
+     "2027-04-16",
+     "2027-04-23"
+    ],
+    "set_on_run": 58,
+    "previous": 2049.28
+   },
+   "best_in_window": {
+    "value": 1976.02,
+    "channel": "strona własna",
+    "dates": [
+     "2027-04-02",
+     "2027-04-09",
+     "2027-04-16",
+     "2027-04-23"
+    ]
+   },
+   "weekends_own_site_eur": {
+    "2027-01-01": null,
+    "2027-01-08": null,
+    "2027-01-15": null,
+    "2027-01-22": null,
+    "2027-01-29": null,
+    "2027-02-05": 785.0,
+    "2027-02-12": null,
+    "2027-02-19": 717.0,
+    "2027-02-26": 700.0,
+    "2027-03-05": 598.0,
+    "2027-03-12": 463.0,
+    "2027-03-19": 463.0,
+    "2027-03-26": null,
+    "2027-04-02": 445.0,
+    "2027-04-09": 445.0,
+    "2027-04-16": 445.0,
+    "2027-04-23": 445.0,
+    "2027-04-30": 535.0
+   },
+   "weekends_own_site_club_eur": {
+    "2027-01-01": null,
+    "2027-01-08": null,
+    "2027-01-15": null,
+    "2027-01-22": null,
+    "2027-01-29": null,
+    "2027-02-05": 753.0,
+    "2027-02-12": null,
+    "2027-02-19": 688.0,
+    "2027-02-26": 672.0,
+    "2027-03-05": 575.0,
+    "2027-03-12": 447.0,
+    "2027-03-19": 447.0,
+    "2027-03-26": null,
+    "2027-04-02": 429.0,
+    "2027-04-09": 429.0,
+    "2027-04-16": 429.0,
+    "2027-04-23": 429.0,
+    "2027-04-30": 515.0
+   }
+  },
+  "poziom511": {
+   "booking_property_id": 331218,
+   "own_site": "booking.profitroom.com/pl/poziom511jurawellnesshotelspa (r1_child5-15=1)",
+   "weekends_booking": {
+    "2027-02-05": 2647,
+    "2027-01-01": null,
+    "2027-01-08": 2605,
+    "2027-03-12": 2773,
+    "2027-01-15": 2808.7,
+    "2027-01-22": 2808.7,
+    "2027-01-29": 2871.7,
+    "2027-02-12": 2773,
+    "2027-02-19": 2647,
+    "2027-02-26": 2647,
+    "2027-03-05": 2857,
+    "2027-03-19": 2773,
+    "2027-03-26": null,
+    "2027-04-02": 2781.4,
+    "2027-04-09": 2781.4,
+    "2027-04-16": 2724.7,
+    "2027-04-23": 2781.4,
+    "2027-04-30": 2704.75
+   },
+   "weekends_own_site": {
+    "2027-01-01": null,
+    "2027-01-08": 2186.0,
+    "2027-01-15": 2350.0,
+    "2027-01-22": 2350.0,
+    "2027-01-29": 2402.0,
+    "2027-02-05": 2220.0,
+    "2027-02-12": null,
+    "2027-02-19": 2220.0,
+    "2027-02-26": 2220.0,
+    "2027-03-05": 2740.0,
+    "2027-03-12": 2434.0,
+    "2027-03-19": 2434.0,
+    "2027-03-26": null,
+    "2027-04-02": 2442.0,
+    "2027-04-09": 2442.0,
+    "2027-04-16": 2393.0,
+    "2027-04-23": 2442.0,
+    "2027-04-30": 2595.0
+   },
+   "weekends_aggregators": {
+    "2027-02-05": {
+     "price": 1945,
+     "seller": "Triverna",
+     "source": "Trivago",
+     "board": "breakfast",
+     "refundable": false,
+     "status": "niepotwierdzona: u sprzedawcy 3403 zł za 2 pokoje dla 2+1"
+    }
+   },
+   "delta_vs_previous_run": {
+    "2027-01-01": "zniknęła dostępność",
+    "2027-01-08": "-1,5%",
+    "2027-01-15": "nowy termin",
+    "2027-01-22": "nowy termin",
+    "2027-01-29": "nowy termin",
+    "2027-02-05": "0",
+    "2027-02-12": "nowy termin",
+    "2027-02-19": "nowy termin",
+    "2027-02-26": "nowy termin",
+    "2027-03-05": "nowy termin",
+    "2027-03-12": "0",
+    "2027-03-19": "nowy termin",
+    "2027-03-26": "nowy termin",
+    "2027-04-02": "nowy termin",
+    "2027-04-09": "nowy termin",
+    "2027-04-16": "nowy termin",
+    "2027-04-23": "nowy termin",
+    "2027-04-30": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-01": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-08": {
+     "booking": 2605,
+     "own_site": 2186.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 419.0,
+     "diff_pct": 19.2
+    },
+    "2027-01-15": {
+     "booking": 2808.7,
+     "own_site": 2350.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 458.7,
+     "diff_pct": 19.5
+    },
+    "2027-01-22": {
+     "booking": 2808.7,
+     "own_site": 2350.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 458.7,
+     "diff_pct": 19.5
+    },
+    "2027-01-29": {
+     "booking": 2871.7,
+     "own_site": 2402.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 469.7,
+     "diff_pct": 19.6
+    },
+    "2027-02-05": {
+     "booking": 2647,
+     "own_site": 2220.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 427.0,
+     "diff_pct": 19.2
+    },
+    "2027-02-12": {
+     "booking": 2773,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-02-19": {
+     "booking": 2647,
+     "own_site": 2220.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 427.0,
+     "diff_pct": 19.2
+    },
+    "2027-02-26": {
+     "booking": 2647,
+     "own_site": 2220.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 427.0,
+     "diff_pct": 19.2
+    },
+    "2027-03-05": {
+     "booking": 2857,
+     "own_site": 2740.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 117.0,
+     "diff_pct": 4.3
+    },
+    "2027-03-12": {
+     "booking": 2773,
+     "own_site": 2434.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 339.0,
+     "diff_pct": 13.9
+    },
+    "2027-03-19": {
+     "booking": 2773,
+     "own_site": 2434.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 339.0,
+     "diff_pct": 13.9
+    },
+    "2027-03-26": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-02": {
+     "booking": 2781.4,
+     "own_site": 2442.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 339.4,
+     "diff_pct": 13.9
+    },
+    "2027-04-09": {
+     "booking": 2781.4,
+     "own_site": 2442.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 339.4,
+     "diff_pct": 13.9
+    },
+    "2027-04-16": {
+     "booking": 2724.7,
+     "own_site": 2393.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 331.7,
+     "diff_pct": 13.9
+    },
+    "2027-04-23": {
+     "booking": 2781.4,
+     "own_site": 2442.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 339.4,
+     "diff_pct": 13.9
+    },
+    "2027-04-30": {
+     "booking": 2704.75,
+     "own_site": 2595.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 109.75,
+     "diff_pct": 4.2
+    }
+   },
+   "hotel_record": {
+    "value": 2186,
+    "channel": "strona własna",
+    "dates": [
+     "2027-01-08"
+    ],
+    "set_on_run": 58,
+    "previous": 2220
+   },
+   "best_in_window": {
+    "value": 2186.0,
+    "channel": "strona własna",
+    "dates": [
+     "2027-01-08"
+    ]
+   }
+  },
+  "muczne": {
+   "booking_property_id": 3048540,
+   "own_site": "lasybieszczadzkie.pl/oferta/cennik/",
+   "weekends_booking": {
+    "2027-01-01": null,
+    "2027-01-08": 720,
+    "2027-01-15": 720,
+    "2027-01-22": null,
+    "2027-01-29": 720,
+    "2027-02-05": 720,
+    "2027-02-12": 720,
+    "2027-02-19": 720,
+    "2027-02-26": 720,
+    "2027-03-05": 720,
+    "2027-03-12": 720,
+    "2027-03-19": 720,
+    "2027-03-26": null,
+    "2027-04-02": 720,
+    "2027-04-09": 720,
+    "2027-04-16": 720,
+    "2027-04-23": 720,
+    "2027-04-30": null
+   },
+   "weekends_own_site": {
+    "2027-01-01": 920.0,
+    "2027-01-08": null,
+    "2027-01-15": null,
+    "2027-01-22": null,
+    "2027-01-29": null,
+    "2027-02-05": null,
+    "2027-02-12": null,
+    "2027-02-19": null,
+    "2027-02-26": null,
+    "2027-03-05": null,
+    "2027-03-12": null,
+    "2027-03-19": null,
+    "2027-03-26": null,
+    "2027-04-02": null,
+    "2027-04-09": null,
+    "2027-04-16": null,
+    "2027-04-23": null,
+    "2027-04-30": null
+   },
+   "weekends_aggregators": {},
+   "delta_vs_previous_run": {
+    "2027-01-01": "0",
+    "2027-01-08": "pojawiła się dostępność",
+    "2027-01-15": "nowy termin",
+    "2027-01-22": "nowy termin",
+    "2027-01-29": "nowy termin",
+    "2027-02-05": "pojawiła się dostępność",
+    "2027-02-12": "nowy termin",
+    "2027-02-19": "nowy termin",
+    "2027-02-26": "nowy termin",
+    "2027-03-05": "nowy termin",
+    "2027-03-12": "pojawiła się dostępność",
+    "2027-03-19": "nowy termin",
+    "2027-03-26": "nowy termin",
+    "2027-04-02": "nowy termin",
+    "2027-04-09": "nowy termin",
+    "2027-04-16": "nowy termin",
+    "2027-04-23": "nowy termin",
+    "2027-04-30": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-01": {
+     "booking": null,
+     "own_site": 920.0,
+     "breakfast": true,
+     "verdict": "tylko strona własna",
+     "room": "jak w kanale"
+    },
+    "2027-01-08": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-01-15": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-01-22": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-29": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-02-05": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-02-12": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-02-19": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-02-26": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-03-05": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-03-12": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-03-19": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-03-26": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-02": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-04-09": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-04-16": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-04-23": {
+     "booking": 720,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-04-30": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    }
+   },
+   "hotel_record": {
+    "value": 720,
+    "channel": "Booking",
+    "dates": [
+     "2027-01-08",
+     "2027-01-15",
+     "2027-01-29",
+     "2027-02-05",
+     "2027-02-12",
+     "2027-02-19",
+     "2027-02-26",
+     "2027-03-05",
+     "2027-03-12",
+     "2027-03-19",
+     "2027-04-02",
+     "2027-04-09",
+     "2027-04-16",
+     "2027-04-23"
+    ],
+    "set_on_run": 58,
+    "previous": 760
+   },
+   "best_in_window": {
+    "value": 720,
+    "channel": "Booking",
+    "dates": [
+     "2027-01-08",
+     "2027-01-15",
+     "2027-01-29",
+     "2027-02-05",
+     "2027-02-12",
+     "2027-02-19",
+     "2027-02-26",
+     "2027-03-05",
+     "2027-03-12",
+     "2027-03-19",
+     "2027-04-02",
+     "2027-04-09",
+     "2027-04-16",
+     "2027-04-23"
+    ]
+   }
+  },
+  "pieniny_grand": {
+   "booking_property_id": 9662061,
+   "own_site": "booking.profitroom.com/pl/pieninygrandszczawnica (r1_child4-12=1)",
+   "weekends_booking": {
+    "2027-02-05": 2110,
+    "2027-01-01": 4218,
+    "2027-01-08": 2042,
+    "2027-03-12": 1702,
+    "2027-01-15": 2118.5,
+    "2027-01-22": 2144,
+    "2027-01-29": 2348,
+    "2027-02-12": 2450,
+    "2027-02-19": 1999.5,
+    "2027-02-26": 1982.5,
+    "2027-03-05": 1702,
+    "2027-03-19": 1719,
+    "2027-03-26": null,
+    "2027-04-02": 1974,
+    "2027-04-09": 1974,
+    "2027-04-16": 2033.5,
+    "2027-04-23": 6632,
+    "2027-04-30": 2552
+   },
+   "weekends_own_site": {
+    "2027-01-01": null,
+    "2027-01-08": 1856.0,
+    "2027-01-15": 1931.0,
+    "2027-01-22": 1956.0,
+    "2027-01-29": 2156.0,
+    "2027-02-05": 1922.0,
+    "2027-02-12": 2255.0,
+    "2027-02-19": 1815.0,
+    "2027-02-26": 1798.0,
+    "2027-03-05": 1584.0,
+    "2027-03-12": 1584.0,
+    "2027-03-19": 1602.0,
+    "2027-03-26": null,
+    "2027-04-02": 1850.0,
+    "2027-04-09": 1850.0,
+    "2027-04-16": 1908.0,
+    "2027-04-23": 6399.0,
+    "2027-04-30": 2414.0
+   },
+   "weekends_aggregators": {
+    "2027-03-12": {
+     "price": 1702,
+     "seller": "Booking/Agoda",
+     "source": "Trivago",
+     "board": "breakfast",
+     "refundable": false,
+     "status": "niezweryfikowana"
+    }
+   },
+   "delta_vs_previous_run": {
+    "2027-01-01": "-20,8%",
+    "2027-01-08": "+0,9%",
+    "2027-01-15": "nowy termin",
+    "2027-01-22": "nowy termin",
+    "2027-01-29": "nowy termin",
+    "2027-02-05": "0",
+    "2027-02-12": "nowy termin",
+    "2027-02-19": "nowy termin",
+    "2027-02-26": "nowy termin",
+    "2027-03-05": "nowy termin",
+    "2027-03-12": "0",
+    "2027-03-19": "nowy termin",
+    "2027-03-26": "nowy termin",
+    "2027-04-02": "nowy termin",
+    "2027-04-09": "nowy termin",
+    "2027-04-16": "nowy termin",
+    "2027-04-23": "nowy termin",
+    "2027-04-30": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-01": {
+     "booking": 4218,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-01-08": {
+     "booking": 2042,
+     "own_site": 1856.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 186.0,
+     "diff_pct": 10.0
+    },
+    "2027-01-15": {
+     "booking": 2118.5,
+     "own_site": 1931.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 187.5,
+     "diff_pct": 9.7
+    },
+    "2027-01-22": {
+     "booking": 2144,
+     "own_site": 1956.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 188.0,
+     "diff_pct": 9.6
+    },
+    "2027-01-29": {
+     "booking": 2348,
+     "own_site": 2156.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 192.0,
+     "diff_pct": 8.9
+    },
+    "2027-02-05": {
+     "booking": 2110,
+     "own_site": 1922.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 188.0,
+     "diff_pct": 9.8
+    },
+    "2027-02-12": {
+     "booking": 2450,
+     "own_site": 2255.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 195.0,
+     "diff_pct": 8.6
+    },
+    "2027-02-19": {
+     "booking": 1999.5,
+     "own_site": 1815.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 184.5,
+     "diff_pct": 10.2
+    },
+    "2027-02-26": {
+     "booking": 1982.5,
+     "own_site": 1798.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 184.5,
+     "diff_pct": 10.3
+    },
+    "2027-03-05": {
+     "booking": 1702,
+     "own_site": 1584.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 118.0,
+     "diff_pct": 7.4
+    },
+    "2027-03-12": {
+     "booking": 1702,
+     "own_site": 1584.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 118.0,
+     "diff_pct": 7.4
+    },
+    "2027-03-19": {
+     "booking": 1719,
+     "own_site": 1602.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 117.0,
+     "diff_pct": 7.3
+    },
+    "2027-03-26": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-02": {
+     "booking": 1974,
+     "own_site": 1850.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 124.0,
+     "diff_pct": 6.7
+    },
+    "2027-04-09": {
+     "booking": 1974,
+     "own_site": 1850.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 124.0,
+     "diff_pct": 6.7
+    },
+    "2027-04-16": {
+     "booking": 2033.5,
+     "own_site": 1908.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 125.5,
+     "diff_pct": 6.6
+    },
+    "2027-04-23": {
+     "booking": 6632,
+     "own_site": 6399.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 233.0,
+     "diff_pct": 3.6
+    },
+    "2027-04-30": {
+     "booking": 2552,
+     "own_site": 2414.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 138.0,
+     "diff_pct": 5.7
+    }
+   },
+   "hotel_record": {
+    "booking": 1507,
+    "own_site": 1408,
+    "dates": [
+     "2026-12-18"
+    ],
+    "set_on_run": 54
+   },
+   "best_in_window": {
+    "value": 1584.0,
+    "channel": "strona własna",
+    "dates": [
+     "2027-03-05",
+     "2027-03-12"
+    ]
+   },
+   "weekends_own_site_club": {
+    "2027-01-01": null,
+    "2027-01-08": 1670.4,
+    "2027-01-15": 1737.9,
+    "2027-01-22": 1760.4,
+    "2027-01-29": 1940.4,
+    "2027-02-05": 1729.8,
+    "2027-02-12": 2029.5,
+    "2027-02-19": 1633.5,
+    "2027-02-26": 1618.2,
+    "2027-03-05": 1425.6,
+    "2027-03-12": 1425.6,
+    "2027-03-19": 1441.8,
+    "2027-03-26": null,
+    "2027-04-02": 1665.0,
+    "2027-04-09": 1665.0,
+    "2027-04-16": 1717.2,
+    "2027-04-23": 5759.1,
+    "2027-04-30": 2172.6
+   }
+  },
+  "rzepiskaview": {
+   "booking_property_id": 6023556,
+   "own_site": null,
+   "weekends_booking": {
+    "2027-02-05": null,
+    "2027-01-01": null,
+    "2027-01-08": null,
+    "2027-03-12": 2640,
+    "2027-01-15": null,
+    "2027-01-22": null,
+    "2027-01-29": null,
+    "2027-02-12": null,
+    "2027-02-19": null,
+    "2027-02-26": null,
+    "2027-03-05": 2640,
+    "2027-03-19": 2640,
+    "2027-03-26": 2640,
+    "2027-04-02": null,
+    "2027-04-09": null,
+    "2027-04-16": null,
+    "2027-04-23": null,
+    "2027-04-30": null
+   },
+   "weekends_own_site": {},
+   "weekends_aggregators": {},
+   "delta_vs_previous_run": {
+    "2027-01-01": "brak jak poprzednio",
+    "2027-01-08": "brak jak poprzednio",
+    "2027-01-15": "nowy termin",
+    "2027-01-22": "nowy termin",
+    "2027-01-29": "nowy termin",
+    "2027-02-05": "brak jak poprzednio",
+    "2027-02-12": "nowy termin",
+    "2027-02-19": "nowy termin",
+    "2027-02-26": "nowy termin",
+    "2027-03-05": "nowy termin",
+    "2027-03-12": "0",
+    "2027-03-19": "nowy termin",
+    "2027-03-26": "nowy termin",
+    "2027-04-02": "nowy termin",
+    "2027-04-09": "nowy termin",
+    "2027-04-16": "nowy termin",
+    "2027-04-23": "nowy termin",
+    "2027-04-30": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-01": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-08": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-15": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-22": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-29": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-02-05": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-02-12": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-02-19": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-02-26": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-03-05": {
+     "booking": 2640,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-03-12": {
+     "booking": 2640,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-03-19": {
+     "booking": 2640,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-03-26": {
+     "booking": 2640,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-04-02": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-09": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-16": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-23": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-30": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": false,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    }
+   },
+   "hotel_record": {
+    "value": 2640,
+    "channel": "Booking (bez śniadania, cały dom)",
+    "dates": [
+     "2027-03-12"
+    ],
+    "set_on_run": 57,
+    "previous": 3040
+   },
+   "best_in_window": {
+    "value": 2640,
+    "channel": "Booking",
+    "dates": [
+     "2027-03-05",
+     "2027-03-12",
+     "2027-03-19",
+     "2027-03-26"
+    ]
+   }
+  },
+  "bachleda_kasprowy": {
+   "booking_property_id": 88736,
+   "own_site": "booking.profitroom.com/pl/bachledahotelkasprowy (r1_child4-12=1)",
+   "weekends_booking": {
+    "2027-02-05": 3320,
+    "2027-01-01": null,
+    "2027-01-08": 3320,
+    "2027-03-12": 2312,
+    "2027-01-15": 3320,
+    "2027-01-22": 3140,
+    "2027-01-29": 2960,
+    "2027-02-12": 3140,
+    "2027-02-19": 2960,
+    "2027-02-26": 2960,
+    "2027-03-05": 2132,
+    "2027-03-19": 1880,
+    "2027-03-26": null,
+    "2027-04-02": 1808,
+    "2027-04-09": 1808,
+    "2027-04-16": 1808,
+    "2027-04-23": 1808,
+    "2027-04-30": null
+   },
+   "weekends_own_site": {
+    "2027-01-01": null,
+    "2027-01-08": 3110.0,
+    "2027-01-15": 2930.0,
+    "2027-01-22": 2730.0,
+    "2027-01-29": 2730.0,
+    "2027-02-05": 2930.0,
+    "2027-02-12": 2730.0,
+    "2027-02-19": 2730.0,
+    "2027-02-26": 2730.0,
+    "2027-03-05": 2070.0,
+    "2027-03-12": 2270.0,
+    "2027-03-19": 1710.0,
+    "2027-03-26": null,
+    "2027-04-02": 1710.0,
+    "2027-04-09": 1710.0,
+    "2027-04-16": 1710.0,
+    "2027-04-23": 1710.0,
+    "2027-04-30": null
+   },
+   "weekends_aggregators": {
+    "2027-03-19": {
+     "price": 1695,
+     "seller": "HolidayCheck",
+     "source": "Trivago",
+     "board": "breakfast",
+     "refundable": false,
+     "status": "niezweryfikowana"
+    },
+    "2027-02-05": {
+     "price": 3239.04,
+     "seller": "lastminute",
+     "source": "lastminute",
+     "board": "nieznane",
+     "refundable": false,
+     "status": "niezweryfikowana"
+    }
+   },
+   "delta_vs_previous_run": {
+    "2027-01-01": "zniknęła dostępność",
+    "2027-01-08": "0",
+    "2027-01-15": "nowy termin",
+    "2027-01-22": "nowy termin",
+    "2027-01-29": "nowy termin",
+    "2027-02-05": "+7,3%",
+    "2027-02-12": "nowy termin",
+    "2027-02-19": "nowy termin",
+    "2027-02-26": "nowy termin",
+    "2027-03-05": "nowy termin",
+    "2027-03-12": "0",
+    "2027-03-19": "nowy termin",
+    "2027-03-26": "nowy termin",
+    "2027-04-02": "nowy termin",
+    "2027-04-09": "nowy termin",
+    "2027-04-16": "nowy termin",
+    "2027-04-23": "nowy termin",
+    "2027-04-30": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-01": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-08": {
+     "booking": 3320,
+     "own_site": 3110.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 210.0,
+     "diff_pct": 6.8
+    },
+    "2027-01-15": {
+     "booking": 3320,
+     "own_site": 2930.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 390.0,
+     "diff_pct": 13.3
+    },
+    "2027-01-22": {
+     "booking": 3140,
+     "own_site": 2730.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 410.0,
+     "diff_pct": 15.0
+    },
+    "2027-01-29": {
+     "booking": 2960,
+     "own_site": 2730.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 230.0,
+     "diff_pct": 8.4
+    },
+    "2027-02-05": {
+     "booking": 3320,
+     "own_site": 2930.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 390.0,
+     "diff_pct": 13.3
+    },
+    "2027-02-12": {
+     "booking": 3140,
+     "own_site": 2730.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 410.0,
+     "diff_pct": 15.0
+    },
+    "2027-02-19": {
+     "booking": 2960,
+     "own_site": 2730.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 230.0,
+     "diff_pct": 8.4
+    },
+    "2027-02-26": {
+     "booking": 2960,
+     "own_site": 2730.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 230.0,
+     "diff_pct": 8.4
+    },
+    "2027-03-05": {
+     "booking": 2132,
+     "own_site": 2070.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 62.0,
+     "diff_pct": 3.0
+    },
+    "2027-03-12": {
+     "booking": 2312,
+     "own_site": 2270.0,
+     "breakfast": true,
+     "verdict": "parytet",
+     "room": "jak w kanale",
+     "diff_pln": 42.0,
+     "diff_pct": 1.9
+    },
+    "2027-03-19": {
+     "booking": 1880,
+     "own_site": 1710.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 170.0,
+     "diff_pct": 9.9
+    },
+    "2027-03-26": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-02": {
+     "booking": 1808,
+     "own_site": 1710.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 98.0,
+     "diff_pct": 5.7
+    },
+    "2027-04-09": {
+     "booking": 1808,
+     "own_site": 1710.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 98.0,
+     "diff_pct": 5.7
+    },
+    "2027-04-16": {
+     "booking": 1808,
+     "own_site": 1710.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 98.0,
+     "diff_pct": 5.7
+    },
+    "2027-04-23": {
+     "booking": 1808,
+     "own_site": 1710.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 98.0,
+     "diff_pct": 5.7
+    },
+    "2027-04-30": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    }
+   },
+   "hotel_record": {
+    "value": 1710,
+    "channel": "strona własna",
+    "dates": [
+     "2027-03-19",
+     "2027-04-02",
+     "2027-04-09",
+     "2027-04-16",
+     "2027-04-23"
+    ],
+    "set_on_run": 58,
+    "previous": 2270
+   },
+   "best_in_window": {
+    "value": 1710.0,
+    "channel": "strona własna",
+    "dates": [
+     "2027-03-19",
+     "2027-04-02",
+     "2027-04-09",
+     "2027-04-16",
+     "2027-04-23"
+    ]
+   }
+  },
+  "orlik": {
+   "booking_property_id": 362602,
+   "own_site": "booking.profitroom.com/pl/pensjonatorlikmountainresort (r1_child4-10=1)",
+   "weekends_booking": {
+    "2027-02-05": null,
+    "2027-01-01": null,
+    "2027-01-08": null,
+    "2027-03-12": 1701.2,
+    "2027-01-15": null,
+    "2027-01-22": null,
+    "2027-01-29": 2098,
+    "2027-02-12": null,
+    "2027-02-19": null,
+    "2027-02-26": null,
+    "2027-03-05": null,
+    "2027-03-19": 1230.42,
+    "2027-03-26": null,
+    "2027-04-02": null,
+    "2027-04-09": null,
+    "2027-04-16": 1230.42,
+    "2027-04-23": 1230.42,
+    "2027-04-30": null
+   },
+   "weekends_own_site": {
+    "2027-01-01": null,
+    "2027-01-08": null,
+    "2027-01-15": null,
+    "2027-01-22": null,
+    "2027-01-29": null,
+    "2027-02-05": null,
+    "2027-02-12": null,
+    "2027-02-19": null,
+    "2027-02-26": null,
+    "2027-03-05": null,
+    "2027-03-12": 1368.0,
+    "2027-03-19": 1368.0,
+    "2027-03-26": null,
+    "2027-04-02": null,
+    "2027-04-09": null,
+    "2027-04-16": 1368.0,
+    "2027-04-23": 1368.0,
+    "2027-04-30": null
+   },
+   "weekends_aggregators": {
+    "2027-03-19": {
+     "price": 1200,
+     "seller": "Agoda",
+     "source": "Trivago",
+     "board": "breakfast",
+     "refundable": false,
+     "status": "niezweryfikowana"
+    }
+   },
+   "delta_vs_previous_run": {
+    "2027-01-01": "brak jak poprzednio",
+    "2027-01-08": "brak jak poprzednio",
+    "2027-01-15": "nowy termin",
+    "2027-01-22": "nowy termin",
+    "2027-01-29": "nowy termin",
+    "2027-02-05": "brak jak poprzednio",
+    "2027-02-12": "nowy termin",
+    "2027-02-19": "nowy termin",
+    "2027-02-26": "nowy termin",
+    "2027-03-05": "brak jak poprzednio",
+    "2027-03-12": "0",
+    "2027-03-19": "0",
+    "2027-03-26": "nowy termin",
+    "2027-04-02": "nowy termin",
+    "2027-04-09": "nowy termin",
+    "2027-04-16": "nowy termin",
+    "2027-04-23": "nowy termin",
+    "2027-04-30": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-01": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-08": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-15": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-22": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-29": {
+     "booking": 2098,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "tylko Booking",
+     "room": "jak w kanale"
+    },
+    "2027-02-05": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-02-12": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-02-19": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-02-26": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-03-05": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-03-12": {
+     "booking": 1701.2,
+     "own_site": 1368.0,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 333.2,
+     "diff_pct": 24.4
+    },
+    "2027-03-19": {
+     "booking": 1230.42,
+     "own_site": 1368.0,
+     "breakfast": true,
+     "verdict": "Booking taniej",
+     "room": "jak w kanale",
+     "diff_pln": -137.58,
+     "diff_pct": -10.1
+    },
+    "2027-03-26": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-02": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-09": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-04-16": {
+     "booking": 1230.42,
+     "own_site": 1368.0,
+     "breakfast": true,
+     "verdict": "Booking taniej",
+     "room": "jak w kanale",
+     "diff_pln": -137.58,
+     "diff_pct": -10.1
+    },
+    "2027-04-23": {
+     "booking": 1230.42,
+     "own_site": 1368.0,
+     "breakfast": true,
+     "verdict": "Booking taniej",
+     "room": "jak w kanale",
+     "diff_pln": -137.58,
+     "diff_pct": -10.1
+    },
+    "2027-04-30": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    }
+   },
+   "hotel_record": {
+    "value": 1230.42,
+    "channel": "Booking",
+    "dates": [
+     "2027-03-19"
+    ],
+    "set_on_run": 57,
+    "previous": 1368
+   },
+   "best_in_window": {
+    "value": 1230.42,
+    "channel": "Booking",
+    "dates": [
+     "2027-03-19",
+     "2027-04-16",
+     "2027-04-23"
+    ]
+   }
+  },
+  "novotel_gdl": {
+   "booking_property_id": 54142,
+   "own_site": "all.accor.com/booking/pl/accor/hotel/1735 (compositions=2-5)",
+   "weekends_booking": {
+    "2027-01-01": null,
+    "2027-01-08": 2658.32,
+    "2027-01-15": 2746.96,
+    "2027-01-22": 2658.32,
+    "2027-01-29": 2658.32,
+    "2027-02-05": 3127.89,
+    "2027-02-12": 3145.84,
+    "2027-02-19": 2924.24,
+    "2027-02-26": 2879.92,
+    "2027-03-05": 3406.44,
+    "2027-03-12": 3101.52,
+    "2027-03-19": 3190.16,
+    "2027-03-26": 4067.25,
+    "2027-04-02": 3531.2,
+    "2027-04-09": 3234.48,
+    "2027-04-16": 3234.48,
+    "2027-04-23": 3893.96,
+    "2027-04-30": 3278.8
+   },
+   "weekends_own_site": {
+    "2027-01-01": null,
+    "2027-01-08": 2663.41,
+    "2027-01-15": 2752.22,
+    "2027-01-22": 2663.41,
+    "2027-01-29": 2663.41,
+    "2027-02-05": 3063.06,
+    "2027-02-12": 3151.87,
+    "2027-02-19": 2929.84,
+    "2027-02-26": 2885.44,
+    "2027-03-05": 3151.87,
+    "2027-03-12": 3107.46,
+    "2027-03-19": 3196.27,
+    "2027-03-26": 3906.75,
+    "2027-04-02": 3462.7,
+    "2027-04-09": 3240.68,
+    "2027-04-16": 3240.68,
+    "2027-04-23": 3595.92,
+    "2027-04-30": 3285.08
+   },
+   "weekends_own_site_effective": {
+    "2027-01-01": null,
+    "2027-01-08": 2412.08,
+    "2027-01-15": 2622.12,
+    "2027-01-22": 2537.75,
+    "2027-01-29": 2537.75,
+    "2027-02-05": 2917.41,
+    "2027-02-12": 3001.78,
+    "2027-02-19": 2725.8,
+    "2027-02-26": 2611.9,
+    "2027-03-05": 3001.78,
+    "2027-03-12": 2811.72,
+    "2027-03-19": 2891.65,
+    "2027-03-26": 3718.92,
+    "2027-04-02": 3216.48,
+    "2027-04-09": 2931.62,
+    "2027-04-16": 2931.62,
+    "2027-04-23": 3423.63,
+    "2027-04-30": 2971.58
+   },
+   "weekends_aggregators": {
+    "2027-01-08": {
+     "price": 2651.75,
+     "seller": "TravelDeals",
+     "source": "TravelDeals",
+     "board": "breakfast",
+     "refundable": true,
+     "status": "niezweryfikowana"
+    }
+   },
+   "delta_vs_previous_run": {
+    "2027-01-01": "zniknęła dostępność",
+    "2027-01-08": "+0,3%",
+    "2027-01-15": "nowy termin",
+    "2027-01-22": "nowy termin",
+    "2027-01-29": "nowy termin",
+    "2027-02-05": "+3,3%",
+    "2027-02-12": "nowy termin",
+    "2027-02-19": "nowy termin",
+    "2027-02-26": "nowy termin",
+    "2027-03-05": "nowy termin",
+    "2027-03-12": "+0,3%",
+    "2027-03-19": "nowy termin",
+    "2027-03-26": "nowy termin",
+    "2027-04-02": "nowy termin",
+    "2027-04-09": "nowy termin",
+    "2027-04-16": "nowy termin",
+    "2027-04-23": "nowy termin",
+    "2027-04-30": "nowy termin"
+   },
+   "cross_check_vs_own_site": {
+    "2027-01-01": {
+     "booking": null,
+     "own_site": null,
+     "breakfast": true,
+     "verdict": "brak w obu kanałach",
+     "room": "jak w kanale"
+    },
+    "2027-01-08": {
+     "booking": 2658.32,
+     "own_site": 2412.08,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 246.24,
+     "diff_pct": 10.2
+    },
+    "2027-01-15": {
+     "booking": 2746.96,
+     "own_site": 2622.12,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 124.84,
+     "diff_pct": 4.8
+    },
+    "2027-01-22": {
+     "booking": 2658.32,
+     "own_site": 2537.75,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 120.57,
+     "diff_pct": 4.8
+    },
+    "2027-01-29": {
+     "booking": 2658.32,
+     "own_site": 2537.75,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 120.57,
+     "diff_pct": 4.8
+    },
+    "2027-02-05": {
+     "booking": 3127.89,
+     "own_site": 2917.41,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 210.48,
+     "diff_pct": 7.2
+    },
+    "2027-02-12": {
+     "booking": 3145.84,
+     "own_site": 3001.78,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 144.06,
+     "diff_pct": 4.8
+    },
+    "2027-02-19": {
+     "booking": 2924.24,
+     "own_site": 2725.8,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 198.44,
+     "diff_pct": 7.3
+    },
+    "2027-02-26": {
+     "booking": 2879.92,
+     "own_site": 2611.9,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 268.02,
+     "diff_pct": 10.3
+    },
+    "2027-03-05": {
+     "booking": 3406.44,
+     "own_site": 3001.78,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 404.66,
+     "diff_pct": 13.5
+    },
+    "2027-03-12": {
+     "booking": 3101.52,
+     "own_site": 2811.72,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 289.8,
+     "diff_pct": 10.3
+    },
+    "2027-03-19": {
+     "booking": 3190.16,
+     "own_site": 2891.65,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 298.51,
+     "diff_pct": 10.3
+    },
+    "2027-03-26": {
+     "booking": 4067.25,
+     "own_site": 3718.92,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 348.33,
+     "diff_pct": 9.4
+    },
+    "2027-04-02": {
+     "booking": 3531.2,
+     "own_site": 3216.48,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 314.72,
+     "diff_pct": 9.8
+    },
+    "2027-04-09": {
+     "booking": 3234.48,
+     "own_site": 2931.62,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 302.86,
+     "diff_pct": 10.3
+    },
+    "2027-04-16": {
+     "booking": 3234.48,
+     "own_site": 2931.62,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 302.86,
+     "diff_pct": 10.3
+    },
+    "2027-04-23": {
+     "booking": 3893.96,
+     "own_site": 3423.63,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 470.33,
+     "diff_pct": 13.7
+    },
+    "2027-04-30": {
+     "booking": 3278.8,
+     "own_site": 2971.58,
+     "breakfast": true,
+     "verdict": "Booking drożej",
+     "room": "jak w kanale",
+     "diff_pln": 307.22,
+     "diff_pct": 10.3
+    }
+   },
+   "hotel_record": {
+    "value": 2404.26,
+    "channel": "accor, cena ALL",
+    "dates": [
+     "2027-01-08"
+    ],
+    "set_on_run": 57,
+    "previous": 2405.8,
+    "note": "roznica tylko z kursu"
+   },
+   "best_in_window": {
+    "value": 2412.08,
+    "channel": "strona własna",
+    "dates": [
+     "2027-01-08"
+    ]
+   }
+  }
+ },
+ "thresholds_triggered": {
+  "global": [
+   "Nowy rekord: Muczne 720 zł na Booking (apartament ze śniadaniem, 14 weekendów); rekordy hoteli: Bachledka 1976, Kasprowy 1710, Poziom 511 2186.",
+   "<=1200 zł: Muczne 720 (14 weekendów), 920 (1-3.01, cennik własny)",
+   "Orlik 19-21.03 Agoda 1200 (niezweryfikowana)"
+  ],
+  "per_hotel": {
+   "muczne": [
+    "rekord 720 (było 760)",
+    "dostępność: pierwszy raz na Booking"
+   ],
+   "bachledka": [
+    "rekord 1976,02",
+    "1.01: brak w obu kanałach"
+   ],
+   "bachleda_kasprowy": [
+    "rekord 1710 (-24,7%)",
+    "5.02 +7%"
+   ],
+   "poziom511": [
+    "rekord 2186",
+    "1.01: brak"
+   ],
+   "carynska": [
+    "1.01: Booking -34%, własna +39%"
+   ],
+   "pieniny_grand": [
+    "1.01: Booking -21%",
+    "cena klubowa 1425,60 blisko 1408"
+   ],
+   "novotel_gdl": [
+    "8.01 2412,08, w granicach 5% od rekordu"
+   ],
+   "orlik": [
+    "1230,42 równe rekordowi (16.04, 23.04)"
+   ]
+  }
+ },
+ "cheapest_overall_any_channel": {
+  "price": 720,
+  "hotel": "Muczne",
+  "dates": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-29",
+   "2027-02-05",
+   "2027-02-12",
+   "2027-02-19",
+   "2027-02-26",
+   "2027-03-05",
+   "2027-03-12",
+   "2027-03-19",
+   "2027-04-02",
+   "2027-04-09",
+   "2027-04-16",
+   "2027-04-23"
+  ]
+ },
+ "notes": [
+  "Muczne: cena Booking dla wyszukiwania 2+1, apartament max 3; potwierdzić, czy obejmuje 5-latka i jego śniadanie.",
+  "Bachledka: Booking z wyszukiwarki (headless) bywa zawyżony; 2.04 sprawdzone pokojowo: 1994,40 zamiast 2588,29.",
+  "Pieniny Grand: strona pokazuje cenę standardową i klubową; w weekends_own_site standardowa (klubowa = 0,9x), przeliczona i sprawdzona na 12.03.",
+  "Agregatory sprawdzone punktowo, nie dla wszystkich weekendów.",
+  "Booking Muczne sprawdzony po raz pierwszy dla całego okna."
+ ],
+ "watch_next_run": [
+  "Muczne apartament 720",
+  "Kasprowy marzec/kwiecień 1710",
+  "Bachledka kwiecień",
+  "Orlik 19.03 Agoda"
+ ],
+ "methodology": "Booking: search_headless (7 hoteli) i room_search (Novotel, Muczne, Bachledka 2.04); strony własne w Chrome; Novotel: elastyczna ze śniadaniem dla 2 os."
+}
