@@ -1023,7 +1023,8 @@ function resetForm() {
   document.getElementById('file-in').value = '';
   document.getElementById('dz').style.display = '';
   document.getElementById('dz-preview').style.display = 'none';
-  document.getElementById('no-doc').checked = false;
+  document.getElementById('no-doc').checked = true;
+  document.getElementById('no-doc').dispatchEvent(new Event('change'));
   document.getElementById('exp-date').value = today();
   document.getElementById('amount').value = '';
   document.getElementById('note').value = '';
