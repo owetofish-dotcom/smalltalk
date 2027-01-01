@@ -2701,31 +2701,18 @@
    "weekends_aggregators": {
     "2027-01-01": "unchecked",
     "2027-01-08": {
-     "price": 2282,
-     "usd": 544.91,
+     "price": 2503,
      "seller": "TravelDeals",
      "source": "TravelDeals",
      "board": "breakfast",
-     "refundable": false,
-     "refundable_offer": {
-      "price": 2503,
-      "usd": 597.64,
-      "free_cancellation_until": "2027-01-02T20:00Z"
-     },
+     "refundable": true,
+     "free_cancellation_until": "2027-01-02T20:00Z",
      "status": "niezweryfikowana"
     },
     "2027-01-15": null,
     "2027-01-22": null,
     "2027-01-29": null,
-    "2027-02-05": {
-     "price": 3462,
-     "usd": 826.74,
-     "seller": "TravelDeals",
-     "source": "TravelDeals",
-     "board": "breakfast",
-     "refundable": false,
-     "status": "niezweryfikowana"
-    },
+    "2027-02-05": null,
     "2027-02-12": "unchecked",
     "2027-02-19": "unchecked",
     "2027-02-26": "unchecked",
@@ -2753,15 +2740,7 @@
      "status": "niezweryfikowana"
     },
     "2027-04-09": "unchecked",
-    "2027-04-16": {
-     "price": 2730,
-     "usd": 652.02,
-     "seller": "TravelDeals",
-     "source": "TravelDeals",
-     "board": "breakfast",
-     "refundable": false,
-     "status": "niezweryfikowana"
-    },
+    "2027-04-16": null,
     "2027-04-23": "unchecked",
     "2027-04-30": "unchecked"
    },
